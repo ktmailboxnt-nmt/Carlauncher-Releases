@@ -1,5 +1,5 @@
 {
- "version": "1.0.17",
- "apk": "apk/Carlauncher-1.0.17.apk",
- "notes": "- Chạm vào sóng nhạc để đổi kiểu\n- Sóng nhạc chạy theo nhịp đều, bớt loạn\n- Bản đồ 4 kiểu: Tối chi tiết, Tối giản, Vệ tinh, Sáng (nút ◐ trên bản đồ lớn)\n- Tối chi tiết không tải được thì tự chuyển nguồn khác"
+ "version": "1.0.18",
+ "apk": "apk/Carlauncher-1.0.18.apk",
+ "notes": "Quay đầu có biểu tượng riêng\n4 kiểu sóng nhạc mới: tổ ong LED, cột tam giác, sóng đối xứng, vòng tròn quanh xe\nChạm vào sóng nhạc để đổi kiểu"
 }
