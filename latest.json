@@ -1,5 +1,5 @@
 {
- "version": "1.0.16",
- "apk": "apk/Carlauncher-1.0.16.apk",
- "notes": "- Thành phố mờ ở chân trời (ban đêm có đèn)\n- Sóng nhạc dài hơn, 3 kiểu: bấm giữ vào sóng để đổi\n- Bản đồ xoay mượt, nhẹ hơn\n- Đi sai đường thì tìm lại nhanh hơn"
+ "version": "1.0.17",
+ "apk": "apk/Carlauncher-1.0.17.apk",
+ "notes": "- Chạm vào sóng nhạc để đổi kiểu\n- Sóng nhạc chạy theo nhịp đều, bớt loạn\n- Bản đồ 4 kiểu: Tối chi tiết, Tối giản, Vệ tinh, Sáng (nút ◐ trên bản đồ lớn)\n- Tối chi tiết không tải được thì tự chuyển nguồn khác"
 }
