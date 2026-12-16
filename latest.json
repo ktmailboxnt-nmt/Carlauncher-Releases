@@ -1,5 +1,5 @@
 {
- "version": "1.0.15",
- "apk": "apk/Carlauncher-1.0.15.apk",
- "notes": "- Bản đồ xoay theo hướng xe (mũi tên luôn chỉ lên)\n- Nút ⬆/N trên bản đồ lớn để đổi sang Bắc lên trên"
+ "version": "1.0.16",
+ "apk": "apk/Carlauncher-1.0.16.apk",
+ "notes": "- Thành phố mờ ở chân trời (ban đêm có đèn)\n- Sóng nhạc dài hơn, 3 kiểu: bấm giữ vào sóng để đổi\n- Bản đồ xoay mượt, nhẹ hơn\n- Đi sai đường thì tìm lại nhanh hơn"
 }
