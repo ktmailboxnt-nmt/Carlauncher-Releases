@@ -1,5 +1,5 @@
 {
- "version": "1.0.12",
- "apk": "apk/Carlauncher-1.0.12.apk",
- "notes": "- Thời tiết đổi theo buổi: sáng, trưa, chiều, hoàng hôn, tối, đêm (có trăng)\n- Nút đỏ \"Thoát dẫn đường\" trên bản đồ lớn\n- Đường không còn tự cong theo GPS, chỉ cong khi đang dẫn đường"
+ "version": "1.0.13",
+ "apk": "apk/Carlauncher-1.0.13.apk",
+ "notes": "- Chữ thời tiết 3 dòng, không còn bị cắt\n- Gửi địa chỉ từ iPhone (link Apple Maps, Phím tắt)\n- Nút điện thoại tự mở app Bluetooth của màn"
 }
