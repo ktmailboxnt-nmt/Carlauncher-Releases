@@ -1,5 +1,5 @@
 {
- "version": "1.0.19",
- "apk": "apk/Carlauncher-1.0.19.apk",
- "notes": "Nút 📱 trên bản đồ lớn: mã QR cho điện thoại Android và iPhone gửi địa chỉ lên xe\nTrang hướng dẫn riêng cho iPhone"
+ "version": "1.0.20",
+ "apk": "apk/Carlauncher-1.0.20.apk",
+ "notes": "Thông số xe OBD2: cáp ELM327 USB hoặc Bluetooth (bật trong Cài đặt)\nVòng tua, nhiệt độ nước, điện áp bình, tiêu hao xăng, mã lỗi\nBấm giữ ô / đồng hồ OBD để chọn thông số muốn xem"
 }
