@@ -1,5 +1,5 @@
 {
- "version": "1.0.11",
- "apk": "apk/Carlauncher-1.0.11.apk",
- "notes": "- Sửa lỗi app bị dừng khi mở (bản 1.0.10)\n- App nhỏ \"Gửi lên xe\" cho điện thoại (quét mã QR trong Cài đặt)\n- Bản đồ \"Tối chi tiết\" đủ quán xá, cửa hàng\n- Bấm giữ bản đồ lớn để chấm điểm đến\n- Mặt cười khi tới nơi"
+ "version": "1.0.12",
+ "apk": "apk/Carlauncher-1.0.12.apk",
+ "notes": "- Thời tiết đổi theo buổi: sáng, trưa, chiều, hoàng hôn, tối, đêm (có trăng)\n- Nút đỏ \"Thoát dẫn đường\" trên bản đồ lớn\n- Đường không còn tự cong theo GPS, chỉ cong khi đang dẫn đường"
 }
