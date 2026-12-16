@@ -1,5 +1,5 @@
 {
- "version": "1.0.13",
- "apk": "apk/Carlauncher-1.0.13.apk",
- "notes": "- Chữ thời tiết 3 dòng, không còn bị cắt\n- Gửi địa chỉ từ iPhone (link Apple Maps, Phím tắt)\n- Nút điện thoại tự mở app Bluetooth của màn"
+ "version": "1.0.14",
+ "apk": "apk/Carlauncher-1.0.14.apk",
+ "notes": "- Nhận đủ link dài (Google Maps, Zalo) gửi từ iPhone qua Phím tắt"
 }
