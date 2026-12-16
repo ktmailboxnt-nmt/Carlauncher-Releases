@@ -1,5 +1,5 @@
 {
- "version": "1.0.4",
- "apk": "apk/Carlauncher-1.0.4.apk",
- "notes": "- Sửa bản đồ bị che, giờ hiện bản đồ nền tối\n- Xe chạy sát vạch giữa\n- Cài đặt: thử mạng tới máy chủ bản đồ/địa danh\n- Nhật ký lỗi: Cài đặt → Nhật ký lỗi (xem / gửi)"
+ "version": "1.0.5",
+ "apk": "apk/Carlauncher-1.0.5.apk",
+ "notes": "- Bản đồ tối Esri, có tên đường\n- Tên địa danh cho thời tiết (BigDataCloud)\n- Đường cong ngay khi đánh lái (gia tốc kế)\n- Cài đặt: dòng \"Cảm biến cua\""
 }
