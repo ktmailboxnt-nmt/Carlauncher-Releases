@@ -1,5 +1,5 @@
 {
- "version": "1.0.3",
- "apk": "apk/Carlauncher-1.0.3.apk",
- "notes": "- La bàn xoay ngay khi vào cua (dùng con quay nếu màn có, không thì đoán trước theo GPS)\n- La bàn xoay mượt, không giật từng nấc\n- Cài đặt: thêm dòng cho biết màn có con quay (gyro) không"
+ "version": "1.0.4",
+ "apk": "apk/Carlauncher-1.0.4.apk",
+ "notes": "- Sửa bản đồ bị che, giờ hiện bản đồ nền tối\n- Xe chạy sát vạch giữa\n- Cài đặt: thử mạng tới máy chủ bản đồ/địa danh\n- Nhật ký lỗi: Cài đặt → Nhật ký lỗi (xem / gửi)"
 }
