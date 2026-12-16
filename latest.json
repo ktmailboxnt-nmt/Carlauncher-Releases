@@ -1,5 +1,5 @@
 {
- "version": "1.0.22",
- "apk": "apk/Carlauncher-1.0.22.apk",
- "notes": "Chuyến đi tự làm lại khi đỗ quá 2 giờ (cả khi màn chỉ ngủ)\nNút ◐ trên bản đồ nhỏ: chạm đổi Sáng/Tối, bấm giữ đổi 4 kiểu\nThành phố chân trời nhỏ và mờ hơn"
+ "version": "1.0.23",
+ "apk": "apk/Carlauncher-1.0.23.apk",
+ "notes": "Thành phố ở chân trời theo ảnh mới, chìm dưới bản đồ\nBỏ quầng sáng ở giữa nền"
 }
