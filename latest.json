@@ -1,5 +1,5 @@
 {
- "version": "1.0.2",
- "apk": "apk/Carlauncher-1.0.2.apk",
- "notes": "- Bản đồ nền tối, đường sáng\n- Sóng nhạc thật nảy theo nhịp\n- GPS bắt nhanh hơn, hiện số vệ tinh\n- Tên địa danh trong thời tiết\n- Đường cong theo chỗ rẽ / khúc cua\n- Nhấn giữ nút Nhạc/Bản đồ/Điện thoại để đổi app"
+ "version": "1.0.3",
+ "apk": "apk/Carlauncher-1.0.3.apk",
+ "notes": "- La bàn xoay ngay khi vào cua (dùng con quay nếu màn có, không thì đoán trước theo GPS)\n- La bàn xoay mượt, không giật từng nấc\n- Cài đặt: thêm dòng cho biết màn có con quay (gyro) không"
 }
