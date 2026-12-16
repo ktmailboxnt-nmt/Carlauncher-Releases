@@ -1,5 +1,5 @@
 {
- "version": "1.0.10",
- "apk": "apk/Carlauncher-1.0.10.apk",
- "notes": "- App nhỏ \"Gửi lên xe\" cho điện thoại (quét mã QR trong Cài đặt để tải)\n- Gửi địa chỉ / link Google Maps từ điện thoại → xe tự dẫn đường\n- Bản đồ \"Tối chi tiết\" đủ quán xá, cửa hàng\n- Bấm giữ bản đồ lớn để chấm điểm đến\n- Ô nhập mã Goong\n- Mặt cười khi tới nơi"
+ "version": "1.0.11",
+ "apk": "apk/Carlauncher-1.0.11.apk",
+ "notes": "- Sửa lỗi app bị dừng khi mở (bản 1.0.10)\n- App nhỏ \"Gửi lên xe\" cho điện thoại (quét mã QR trong Cài đặt)\n- Bản đồ \"Tối chi tiết\" đủ quán xá, cửa hàng\n- Bấm giữ bản đồ lớn để chấm điểm đến\n- Mặt cười khi tới nơi"
 }
