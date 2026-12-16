@@ -1,5 +1,5 @@
 {
- "version": "1.0.7",
- "apk": "apk/Carlauncher-1.0.7.apk",
- "notes": "- Dẫn đường ngay trong app: bấm bản đồ để tìm nơi đến, vẽ đường, báo rẽ, giọng đọc (bật/tắt được)\n- Bản đồ tối chi tiết; chọn kiểu bản đồ trong Cài đặt (Tối chi tiết / Tối giản / Vệ tinh)\n- Hiện số vệ tinh GPS và tên WiFi/nhà mạng trên la bàn (biểu tượng vàng)\n- Giảm lag bản đồ khi dẫn đường"
+ "version": "1.0.8",
+ "apk": "apk/Carlauncher-1.0.8.apk",
+ "notes": "- Dẫn đường ngay trong app: bấm bản đồ để tìm nơi đến, vẽ đường, báo rẽ, giọng đọc (bật/tắt được)\n- Bản đồ tối chi tiết; chọn kiểu bản đồ trong Cài đặt\n- Trên la bàn: số vệ tinh GPS, tên WiFi/nhà mạng, Bluetooth đang kết nối (biểu tượng vàng)\n- Giảm lag bản đồ khi dẫn đường"
 }
