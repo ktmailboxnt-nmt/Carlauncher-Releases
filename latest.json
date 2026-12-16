@@ -1,5 +1,5 @@
 {
- "version": "1.0.20",
- "apk": "apk/Carlauncher-1.0.20.apk",
- "notes": "Thông số xe OBD2: cáp ELM327 USB hoặc Bluetooth (bật trong Cài đặt)\nVòng tua, nhiệt độ nước, điện áp bình, tiêu hao xăng, mã lỗi\nBấm giữ ô / đồng hồ OBD để chọn thông số muốn xem"
+ "version": "1.0.21",
+ "apk": "apk/Carlauncher-1.0.21.apk",
+ "notes": "Thành phố ở chân trời kiểu mới: đêm có đèn cửa sổ, đèn đường; ngày xám xanh có sương\nSửa lỗi hình thành phố quá sáng và tràn sang bản đồ"
 }
