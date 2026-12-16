@@ -1,5 +1,5 @@
 {
- "version": "1.0.14",
- "apk": "apk/Carlauncher-1.0.14.apk",
- "notes": "- Nhận đủ link dài (Google Maps, Zalo) gửi từ iPhone qua Phím tắt"
+ "version": "1.0.15",
+ "apk": "apk/Carlauncher-1.0.15.apk",
+ "notes": "- Bản đồ xoay theo hướng xe (mũi tên luôn chỉ lên)\n- Nút ⬆/N trên bản đồ lớn để đổi sang Bắc lên trên"
 }
