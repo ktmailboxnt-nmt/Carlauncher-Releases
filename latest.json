@@ -1,5 +1,5 @@
 {
- "version": "1.0.18",
- "apk": "apk/Carlauncher-1.0.18.apk",
- "notes": "Quay đầu có biểu tượng riêng\n4 kiểu sóng nhạc mới: tổ ong LED, cột tam giác, sóng đối xứng, vòng tròn quanh xe\nChạm vào sóng nhạc để đổi kiểu"
+ "version": "1.0.19",
+ "apk": "apk/Carlauncher-1.0.19.apk",
+ "notes": "Nút 📱 trên bản đồ lớn: mã QR cho điện thoại Android và iPhone gửi địa chỉ lên xe\nTrang hướng dẫn riêng cho iPhone"
 }
