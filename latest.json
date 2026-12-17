@@ -1,5 +1,5 @@
 {
- "version": "1.0.24",
- "apk": "apk/Carlauncher-1.0.24.apk",
- "notes": "Giao diện kín màn (hết dải trống hai bên), hợp cả màn ngang dài\nThành phố mới canh giữa đường, không đè ô tốc độ và bản đồ\nBan ngày thành phố không bị sáng xám"
+ "version": "1.0.25",
+ "apk": "apk/Carlauncher-1.0.25.apk",
+ "notes": "• Vòng xoay: vẽ bồn tròn, dải xanh ôm vòng và ra đúng lối (thẳng/trái/phải/quay đầu)\n• Hướng rẽ đo theo đường thật trên bản đồ, hết chỉ sai trái/phải\n• Tới cổng (dưới 80 m) là báo đã đến nơi, hết chạy vòng quanh\n• Thành phố Nha Trang về đêm\n• Có OBD: 4 ô số to hơn, dễ nhìn"
 }
