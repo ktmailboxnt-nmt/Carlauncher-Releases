@@ -1,5 +1,5 @@
 {
-  "version": "1.0.34",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.34/Carlauncher-1.0.34.apk",
-  "notes": "Tối ưu tốc độ: màn chính mượt hơn, đỡ giật khi chạy xe; bản đồ chỉ tải phần đang hiện; mở app nhanh hơn, tốn ít RAM hơn."
+  "version": "1.0.35",
+  "apk": "apk/Carlauncher-1.0.35.apk",
+  "notes": "Trở lại như bản 1.0.33 (bản 1.0.34 bị giật hơn)."
 }
