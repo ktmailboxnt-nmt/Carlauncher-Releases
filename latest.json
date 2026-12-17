@@ -1,5 +1,5 @@
 {
   "version": "1.0.53",
-  "apk": "apk/Carlauncher-1.0.53.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.53/Carlauncher-1.0.53.apk",
   "notes": "• Bản đồ Việt Nam có bản cập nhật hằng tháng thì app hỏi trước \"Có bản cập nhật bản đồ, bạn có muốn cập nhật không?\"; đồng ý là tải ngầm, trong lúc tải vẫn dùng bình thường.\n• Đồng hồ nằm giữa, thẳng hàng với ngày và thứ."
 }
