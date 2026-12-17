@@ -1,5 +1,5 @@
 {
   "version": "1.0.37",
-  "apk": "apk/Carlauncher-1.0.37.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.37/Carlauncher-1.0.37.apk",
   "notes": "Bản đồ mới MapLibre: mượt hơn, chữ tiếng Việt, xe trượt mượt; bản đồ offline Việt Nam (nút ⤓ khi mở bản đồ lớn). Về bản đồ cũ: Cài đặt → nút Bản đồ."
 }
