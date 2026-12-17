@@ -1,5 +1,5 @@
 {
-  "version": "1.0.30",
-  "apk": "apk/Carlauncher-1.0.30.apk",
-  "notes": "Chỉnh ảnh nền (khung vuông/tròn, làm mờ ngoài khung, độ sáng, tối góc, xoay, lật), khung trang trí (vàng, kính, góc vàng, neon, PNG từ điện thoại), khung bản đồ 4 kiểu: giữ 2 giây để kéo/đổi cỡ, chỉnh độ rõ. App Gửi lên xe 1.2.0 gửi được ảnh."
+  "version": "1.0.31",
+  "apk": "apk/Carlauncher-1.0.31.apk",
+  "notes": "Sửa bản đồ không có dữ liệu (bỏ máy chủ CARTO, dùng Esri, dự phòng OSM Pháp). Chụm 2 ngón trên bản đồ nhỏ để phóng to/thu nhỏ. Chỉnh độ mờ viền bản đồ."
 }
