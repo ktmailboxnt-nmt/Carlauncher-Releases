@@ -1,5 +1,5 @@
 {
-  "version": "1.0.29",
-  "apk": "apk/Carlauncher-1.0.29.apk",
-  "notes": "Bản đồ nhanh hơn (máy chủ CARTO, tự chuyển nếu lỗi), tải bản đồ offline, tải trước dọc tuyến. GPS: hiện độ mạnh sóng, nút Làm mới GPS, tự làm mới khi lâu không bắt được. Hiện đang đỗ ngay khi mất GPS."
+  "version": "1.0.30",
+  "apk": "apk/Carlauncher-1.0.30.apk",
+  "notes": "Chỉnh ảnh nền (khung vuông/tròn, làm mờ ngoài khung, độ sáng, tối góc, xoay, lật), khung trang trí (vàng, kính, góc vàng, neon, PNG từ điện thoại), khung bản đồ 4 kiểu: giữ 2 giây để kéo/đổi cỡ, chỉnh độ rõ. App Gửi lên xe 1.2.0 gửi được ảnh."
 }
