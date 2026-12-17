@@ -1,5 +1,5 @@
 {
   "version": "1.0.50",
-  "apk": "apk/Carlauncher-1.0.50.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.50/Carlauncher-1.0.50.apk",
   "notes": "• Báo cập nhật chắc chắn hơn: mỗi lần nổ máy đều kiểm tra, đợi có mạng rồi mới hỏi, lỗi thì tự thử lại.\n• Ô Đỗ: chỉ tính lúc dừng tại chỗ mà vẫn nổ máy (trên 1 phút); đèn đỏ và lúc tắt máy không tính.\n• Hiện tổng thời gian đỗ nổ máy trong ngày.\n• Thời gian chuyến đi chỉ tính lúc xe lăn bánh."
 }
