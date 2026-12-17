@@ -1,0 +1,39 @@
+# Rút các khu cơ quan (công an, UBND, toà án, cứu hoả, quân sự, trại giam…) từ OpenStreetMap Việt Nam
+# thành file nhỏ khu-cq.pmtiles, đăng vào Release "ban-do-vn" để app tô màu, kẻ vạch từng khu.
+# Chạy khi sửa file này, bấm tay, và tự chạy ngày 3 hằng tháng.
+name: Khu co quan
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/khu-cq.yml, ban-do/khu_cq.py]
+  workflow_dispatch:
+  schedule:
+    - cron: "41 20 2 * *"
+permissions:
+  contents: write
+concurrency: khu-cq
+jobs:
+  cq:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cai cong cu
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool libsqlite3-dev zlib1g-dev build-essential >/dev/null
+          git clone -q --depth 1 https://github.com/felt/tippecanoe.git /tmp/tc
+          make -s -C /tmp/tc -j4 >/dev/null 2>&1 && sudo make -s -C /tmp/tc install >/dev/null
+          tippecanoe --version
+      - name: Tai du lieu OpenStreetMap Viet Nam
+        run: curl -sfL -o vn.osm.pbf https://download.geofabrik.de/asia/vietnam-latest.osm.pbf && ls -l vn.osm.pbf
+      - name: Rut khu co quan
+        run: |
+          osmium tags-filter vn.osm.pbf wra/amenity=police,townhall,courthouse,fire_station,prison wra/office=government wra/landuse=military,government wra/military wra/government -o cq.osm.pbf --overwrite
+          osmium export cq.osm.pbf -f geojsonseq --geometry-types=polygon -o cq.geojsonseq --overwrite
+          python3 ban-do/khu_cq.py cq.geojsonseq cq.geojson
+          tippecanoe -q -o khu-cq.pmtiles -l cq -Z10 -z14 --drop-densest-as-needed --force cq.geojson
+          ls -l khu-cq.pmtiles
+      - name: Dang len Release ban-do-vn
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload ban-do-vn khu-cq.pmtiles --clobber
