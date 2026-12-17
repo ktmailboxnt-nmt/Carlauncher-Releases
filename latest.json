@@ -1,5 +1,5 @@
 {
-  "version": "1.0.33",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.33/Carlauncher-1.0.33.apk",
-  "notes": "Chọn mẫu xe (130 mẫu) trong Cài đặt → Giao diện. Vòng sai số GPS trên bản đồ, cảnh báo GPS yếu, ẩn độ cao sai. Đổi tên nền thành Toàn cảnh."
+  "version": "1.0.34",
+  "apk": "apk/Carlauncher-1.0.34.apk",
+  "notes": "Tối ưu tốc độ: màn chính mượt hơn, đỡ giật khi chạy xe; bản đồ chỉ tải phần đang hiện; mở app nhanh hơn, tốn ít RAM hơn."
 }
