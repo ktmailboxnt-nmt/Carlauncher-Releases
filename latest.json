@@ -1,5 +1,5 @@
 {
-  "version": "1.0.28",
-  "apk": "apk/Carlauncher-1.0.28.apk",
-  "notes": "Mở app nhanh hơn: nền vẽ ở luồng phụ và lưu sẵn, bản đồ hiện ngay vị trí cũ, việc phụ chạy sau. Gửi ảnh nền từ điện thoại qua mã QR."
+  "version": "1.0.29",
+  "apk": "apk/Carlauncher-1.0.29.apk",
+  "notes": "Bản đồ nhanh hơn (máy chủ CARTO, tự chuyển nếu lỗi), tải bản đồ offline, tải trước dọc tuyến. GPS: hiện độ mạnh sóng, nút Làm mới GPS, tự làm mới khi lâu không bắt được. Hiện đang đỗ ngay khi mất GPS."
 }
