@@ -1,0 +1,56 @@
+# Cắt bản đồ Việt Nam (.pmtiles, Protomaps/OpenStreetMap, zoom 0–15) từ bản build mới nhất
+# rồi đăng vào Release "ban-do-vn" để màn xe tải về dùng offline.
+# Chạy khi sửa file này / vùng cắt, bấm tay (Run workflow), và tự chạy ngày 2 hằng tháng.
+name: Ban do Viet Nam
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/ban-do.yml, ban-do/vn.geojson]
+  workflow_dispatch:
+  schedule:
+    - cron: "23 21 1 * *"
+permissions:
+  contents: write
+concurrency: ban-do
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - name: Cai go-pmtiles
+        run: go install github.com/protomaps/go-pmtiles@latest
+      - name: Tim ban build moi nhat
+        run: |
+          for i in 0 1 2 3 4 5 6 7; do
+            D=$(date -u -d "-$i day" +%Y%m%d)
+            if curl -sfI "https://build.protomaps.com/$D.pmtiles" >/dev/null; then echo "D=$D" >> $GITHUB_ENV; echo "Dung ban $D"; exit 0; fi
+          done
+          echo "Khong tim thay ban build" && exit 1
+      - name: Cat vung Viet Nam
+        run: |
+          ~/go/bin/go-pmtiles extract "https://build.protomaps.com/$D.pmtiles" vietnam.pmtiles --region=ban-do/vn.geojson --download-threads=8 2>&1 | grep -v "fetching chunks" | tail -5
+          ~/go/bin/go-pmtiles verify vietnam.pmtiles
+          ls -l vietnam.pmtiles
+      - name: Dang len Release ban-do-vn
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SIZE=$(stat -c %s vietnam.pmtiles)
+          NOTES="Bản đồ Việt Nam offline (.pmtiles) – dữ liệu OpenStreetMap ngày $D, zoom 0–15, $((SIZE/1048576)) MB. © OpenStreetMap contributors, Protomaps."
+          if ! gh release view ban-do-vn >/dev/null 2>&1; then
+            gh release create ban-do-vn --title "Bản đồ Việt Nam (offline)" --notes "$NOTES" --latest=false --target "$GITHUB_SHA"
+          else
+            gh release edit ban-do-vn --notes "$NOTES"
+          fi
+          gh release upload ban-do-vn vietnam.pmtiles --clobber
+          URL="https://github.com/${{ github.repository }}/releases/download/ban-do-vn/vietnam.pmtiles"
+          jq -n --arg d "$D" --arg u "$URL" --argjson s "$SIZE" '{date:$d, size:$s, url:$u}' > ban-do/ban-do.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ban-do/ban-do.json
+          git diff --cached --quiet || { git commit -qm "Ban do VN: $D"; git pull -q --rebase; git push -q; }
