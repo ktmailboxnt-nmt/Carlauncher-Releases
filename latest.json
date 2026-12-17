@@ -1,5 +1,5 @@
 {
   "version": "1.0.44",
-  "apk": "apk/Carlauncher-1.0.44.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.44/Carlauncher-1.0.44.apk",
   "notes": "Thêm nút \"📨 Báo lỗi / Góp ý tính năng\" trong Cài đặt: gõ và gửi thẳng từ app, tự kèm nhật ký lỗi; mất mạng thì tự gửi lại sau."
 }
