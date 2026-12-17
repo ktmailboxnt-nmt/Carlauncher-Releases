@@ -1,5 +1,5 @@
 {
   "version": "1.0.42",
-  "apk": "apk/Carlauncher-1.0.42.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.42/Carlauncher-1.0.42.apk",
   "notes": "Bản đồ: tô màu, kẻ vạch cả khu công an, UBND, toà án, cứu hoả, quân sự (app tự tải file nhỏ ~2 MB); hiện nhiều biểu tượng quán xá hơn; đi chậm bản đồ gần, trên 40 km/h tự lùi xa hơn."
 }
