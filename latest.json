@@ -1,5 +1,5 @@
 {
-  "version": "1.0.50",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.50/Carlauncher-1.0.50.apk",
-  "notes": "• Báo cập nhật chắc chắn hơn: mỗi lần nổ máy đều kiểm tra, đợi có mạng rồi mới hỏi, lỗi thì tự thử lại.\n• Ô Đỗ: chỉ tính lúc dừng tại chỗ mà vẫn nổ máy (trên 1 phút); đèn đỏ và lúc tắt máy không tính.\n• Hiện tổng thời gian đỗ nổ máy trong ngày.\n• Thời gian chuyến đi chỉ tính lúc xe lăn bánh."
+  "version": "1.0.51",
+  "apk": "apk/Carlauncher-1.0.51.apk",
+  "notes": "• Bản đồ lớn: mũi tên xe về giữa màn hình.\n• Hiện nhiều địa điểm hơn (quán ăn, cafe, ngân hàng, cây xăng, nhà thuốc...), mỗi loại một màu.\n• Đường nhiều màu: đường chính xanh/vàng, đường phụ cam, đường nhánh xanh ngọc."
 }
