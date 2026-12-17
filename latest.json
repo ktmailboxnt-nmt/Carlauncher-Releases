@@ -1,5 +1,5 @@
 {
   "version": "1.0.32",
-  "apk": "apk/Carlauncher-1.0.32.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.32/Carlauncher-1.0.32.apk",
   "notes": "Bản đồ offline cả Việt Nam (tải 1 lần ~280 MB, không cần mạng, đủ quán/cây xăng/tên đường). Sửa Cài đặt vuốt bị nhảy về đầu. Thanh độ sáng làm tối màn được."
 }
