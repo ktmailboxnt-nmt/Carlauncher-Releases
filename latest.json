@@ -1,5 +1,5 @@
 {
- "version": "1.0.25",
- "apk": "apk/Carlauncher-1.0.25.apk",
- "notes": "• Vòng xoay: vẽ bồn tròn, dải xanh ôm vòng và ra đúng lối (thẳng/trái/phải/quay đầu)\n• Hướng rẽ đo theo đường thật trên bản đồ, hết chỉ sai trái/phải\n• Tới cổng (dưới 80 m) là báo đã đến nơi, hết chạy vòng quanh\n• Thành phố Nha Trang về đêm\n• Có OBD: 4 ô số to hơn, dễ nhìn"
+ "version": "1.0.26",
+ "apk": "apk/Carlauncher-1.0.26.apk",
+ "notes": "• Nền mới: Toàn cảnh Nha Trang ngày/đêm, đường như cầu ra biển, mờ dần cuối đường\n• Bản đồ chọn kiểu: chữ nhật hoặc tròn\n• Thanh dưới kính trong suốt viền vàng\n• Sóng nhạc chọn màu: nhiều màu, xanh ngọc, vàng, xanh lá\n• Nút đổi nhanh ngày/đêm trên cùng\n• Cài đặt → Giao diện: chọn nền, bản đồ, màu sóng, ngày/đêm"
 }
