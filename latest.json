@@ -1,5 +1,5 @@
 {
-  "version": "1.0.39",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.39/Carlauncher-1.0.39.apk",
-  "notes": "Bản đồ có màu đất riêng từng khu: dân cư, trường học, bệnh viện, công viên, khu công nghiệp, bãi biển, sông biển… (cả kiểu tối và sáng)."
+  "version": "1.0.40",
+  "apk": "apk/Carlauncher-1.0.40.apk",
+  "notes": "Bản đồ: khu dân cư màu xám xanh, khu thương mại cam đất, khu quân sự xanh rêu viền nét đứt; công an (xanh), UBND (đỏ), toà án (tím), cứu hoả (cam) có chấm màu và tên."
 }
