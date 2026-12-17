@@ -1,5 +1,5 @@
 {
   "version": "1.0.47",
-  "apk": "apk/Carlauncher-1.0.47.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.47/Carlauncher-1.0.47.apk",
   "notes": "App tự hỏi bản cập nhật mỗi lần về màn chính hoặc màn thức dậy khi nổ máy (tối đa 6 tiếng/lần); xe đang chạy thì đợi dừng mới hiện bảng."
 }
