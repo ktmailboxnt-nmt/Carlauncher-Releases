@@ -1,5 +1,5 @@
 {
- "version": "1.0.26",
- "apk": "apk/Carlauncher-1.0.26.apk",
- "notes": "• Nền mới: Toàn cảnh Nha Trang ngày/đêm, đường như cầu ra biển, mờ dần cuối đường\n• Bản đồ chọn kiểu: chữ nhật hoặc tròn\n• Thanh dưới kính trong suốt viền vàng\n• Sóng nhạc chọn màu: nhiều màu, xanh ngọc, vàng, xanh lá\n• Nút đổi nhanh ngày/đêm trên cùng\n• Cài đặt → Giao diện: chọn nền, bản đồ, màu sóng, ngày/đêm"
+  "version": "1.0.27",
+  "apk": "apk/Carlauncher-1.0.27.apk",
+  "notes": "Ảnh nền của tôi: gửi ảnh từ điện thoại qua mã QR (kéo vạch chân trời, xoay, ngày/đêm) hoặc chọn ảnh trong máy xe."
 }
