@@ -1,5 +1,5 @@
 {
-  "version": "1.0.40",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.40/Carlauncher-1.0.40.apk",
-  "notes": "Bản đồ: khu dân cư màu xám xanh, khu thương mại cam đất, khu quân sự xanh rêu viền nét đứt; công an (xanh), UBND (đỏ), toà án (tím), cứu hoả (cam) có chấm màu và tên."
+  "version": "1.0.41",
+  "apk": "apk/Carlauncher-1.0.41.apk",
+  "notes": "Bản đồ tối chi tiết: đường tối viền sáng, đường chính viền xanh; nhiều biểu tượng màu: quán ăn, cà phê, khách sạn, ngân hàng, nhà thuốc, bệnh viện, xăng, đỗ xe, công an, chùa, chợ… Sửa lỗi có chỗ bản đồ bị trống."
 }
