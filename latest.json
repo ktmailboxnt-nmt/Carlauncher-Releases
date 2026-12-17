@@ -1,5 +1,5 @@
 {
   "version": "1.0.48",
-  "apk": "apk/Carlauncher-1.0.48.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.48/Carlauncher-1.0.48.apk",
   "notes": "• Sửa lỗi bản đồ không xoay, không chạy theo xe.\n• Chuyến đi tính theo ngày: tự làm mới lúc 0h, trong ngày muốn làm lại thì bấm đặt lại."
 }
