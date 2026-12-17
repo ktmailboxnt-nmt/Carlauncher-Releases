@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlauncher – Lượt tải</title>
+<style>
+  :root { --bg:#0b0f16; --card:#141b26; --line:#233042; --txt:#e8eef6; --dim:#8a99ad; --acc:#ffb547; --acc2:#3fd0ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(120% 80% at 50% 0%, #17243a 0%, var(--bg) 60%); color:var(--txt);
+         font:16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; min-height:100vh; }
+  main { max-width:620px; margin:0 auto; padding:28px 18px 40px; }
+  h1 { font-size:22px; margin:0 0 4px; letter-spacing:.3px; }
+  .sub { color:var(--dim); font-size:14px; margin-bottom:22px; }
+  .hero { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; text-align:center; }
+  .big { font-size:64px; font-weight:800; line-height:1; color:var(--acc); font-variant-numeric:tabular-nums; }
+  .big small { display:block; font-size:15px; font-weight:500; color:var(--dim); margin-top:8px; }
+  .row { display:flex; gap:12px; margin-top:12px; }
+  .stat { flex:1; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; }
+  .stat b { display:block; font-size:22px; color:var(--acc2); font-variant-numeric:tabular-nums; }
+  .stat span { color:var(--dim); font-size:13px; }
+  h2 { font-size:16px; margin:26px 0 10px; color:var(--dim); font-weight:600; }
+  .ver { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:8px; }
+  .ver .top { display:flex; justify-content:space-between; align-items:baseline; gap:8px; }
+  .ver .name { font-weight:700; }
+  .ver .tag { font-size:11px; background:var(--acc); color:#000; border-radius:6px; padding:1px 6px; margin-left:6px; font-weight:700; }
+  .ver .n { font-weight:700; font-variant-numeric:tabular-nums; }
+  .ver .date { color:var(--dim); font-size:12px; }
+  .bar { height:6px; background:#0d131c; border-radius:3px; margin-top:8px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:linear-gradient(90deg, var(--acc2), var(--acc)); border-radius:3px; }
+  .notes { color:var(--dim); font-size:13px; margin-top:6px; }
+  .btn { display:block; margin-top:16px; text-align:center; background:var(--acc); color:#000; font-weight:800;
+         text-decoration:none; padding:13px; border-radius:12px; }
+  .foot { color:var(--dim); font-size:12px; margin-top:22px; text-align:center; }
+  .err { color:#ff8a8a; text-align:center; padding:20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🚗 Carlauncher</h1>
+  <div class="sub">Màn hình chính cho màn Android ô tô · thống kê lượt tải</div>
+
+  <div class="hero">
+    <div class="big" id="total">…<small>lượt tải</small></div>
+    <a class="btn" id="dl" href="https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/latest">⬇ Tải bản mới nhất</a>
+  </div>
+  <div class="row">
+    <div class="stat"><b id="latest">…</b><span>bản mới nhất</span></div>
+    <div class="stat"><b id="latestN">…</b><span>lượt tải bản này</span></div>
+    <div class="stat"><b id="count">…</b><span>số bản đã ra</span></div>
+  </div>
+
+  <h2>Theo từng phiên bản</h2>
+  <div id="list"></div>
+
+  <div class="foot">Số liệu lấy trực tiếp từ GitHub, gồm cả lượt màn xe tự cập nhật.<br>
+    Bắt đầu đếm từ bản 1.0.32 (17/12/2026). <span id="when"></span></div>
+</main>
+<script>
+const REPO = "ktmailboxnt-nmt/Carlauncher-Releases";
+const fmt = n => n.toLocaleString("vi-VN");
+const day = s => new Date(s).toLocaleDateString("vi-VN");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+async function load() {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/releases?per_page=100`, {cache:"no-store"});
+    if (!r.ok) throw new Error(r.status === 403 ? "GitHub đang giới hạn lượt xem, thử lại sau ít phút" : "Lỗi " + r.status);
+    const rel = (await r.json()).filter(x => !x.draft).map(x => {
+      const apks = x.assets.filter(a => /^Carlauncher.*\.apk$/i.test(a.name));
+      return { name: x.name || x.tag_name, tag: x.tag_name, date: x.published_at,
+               n: apks.reduce((s, a) => s + a.download_count, 0), url: apks[0]?.browser_download_url,
+               notes: x.body || "" };
+    }).sort((a, b) => new Date(b.date) - new Date(a.date));
+
+    const total = rel.reduce((s, x) => s + x.n, 0);
+    const max = Math.max(1, ...rel.map(x => x.n));
+    document.getElementById("total").innerHTML = fmt(total) + "<small>lượt tải</small>";
+    document.getElementById("count").textContent = rel.length;
+    if (rel.length) {
+      document.getElementById("latest").textContent = rel[0].tag;
+      document.getElementById("latestN").textContent = fmt(rel[0].n);
+      if (rel[0].url) document.getElementById("dl").href = rel[0].url;
+    } else {
+      document.getElementById("latest").textContent = "–";
+      document.getElementById("latestN").textContent = "0";
+    }
+    document.getElementById("list").innerHTML = rel.map((x, i) => `
+      <div class="ver">
+        <div class="top"><span class="name">${esc(x.tag)}${i === 0 ? '<span class="tag">MỚI</span>' : ''}</span>
+          <span class="n">${fmt(x.n)} lượt</span></div>
+        <div class="date">${day(x.date)}</div>
+        <div class="bar"><i style="width:${(x.n / max * 100).toFixed(1)}%"></i></div>
+        ${x.notes ? `<div class="notes">${esc(x.notes)}</div>` : ""}
+      </div>`).join("") || '<div class="err">Chưa có bản nào.</div>';
+    document.getElementById("when").textContent = "Cập nhật lúc " + new Date().toLocaleTimeString("vi-VN", {hour:"2-digit", minute:"2-digit"}) + ".";
+  } catch (e) {
+    document.getElementById("list").innerHTML = `<div class="err">Không tải được số liệu: ${esc(e.message)}</div>`;
+  }
+}
+load();
+setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>

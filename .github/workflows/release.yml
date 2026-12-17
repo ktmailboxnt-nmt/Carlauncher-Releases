@@ -1,0 +1,41 @@
+# Mỗi lần latest.json đổi: tạo Release v<version> kèm file APK (để GitHub đếm lượt tải),
+# rồi đổi link "apk" trong latest.json sang link Release.
+name: Tao ban phat hanh
+on:
+  push:
+    branches: [main]
+    paths: [latest.json, .github/workflows/release.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tao Release va doi link tai
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          V=$(jq -r .version latest.json)
+          APK=$(jq -r .apk latest.json)
+          TAG="v$V"
+          FILE="Carlauncher-$V.apk"
+          URL="https://github.com/${{ github.repository }}/releases/download/$TAG/$FILE"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            SRC="apk/$FILE"
+            case "$APK" in http*) ;; *) SRC="$APK" ;; esac
+            test -f "$SRC"
+            jq -r .notes latest.json > /tmp/notes.txt
+            if [ "$(basename "$SRC")" != "$FILE" ]; then cp "$SRC" "/tmp/$FILE"; SRC="/tmp/$FILE"; fi
+            gh release create "$TAG" "$SRC" --title "Carlauncher $V" --notes-file /tmp/notes.txt --target "$GITHUB_SHA" --latest
+          fi
+          if [ "$APK" != "$URL" ]; then
+            jq --arg u "$URL" '.apk=$u' latest.json > /tmp/l.json && cp /tmp/l.json latest.json
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -qam "latest.json: tai tu Release $TAG"
+            git push -q
+          fi
