@@ -1,5 +1,5 @@
 {
   "version": "1.0.64",
-  "apk": "apk/Carlauncher-1.0.64.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.64/Carlauncher-1.0.64.apk",
   "notes": "• Thêm nhiều kiểu: 24 đồng hồ, 23 la bàn, 25 thời tiết, 23 tốc độ (trống số lăn, radar, khối kính…).\n• Giữ vào đồng hồ / la bàn / thời tiết / tốc độ để chọn kiểu."
 }
