@@ -1,5 +1,5 @@
 {
   "version": "1.0.55",
-  "apk": "apk/Carlauncher-1.0.55.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.55/Carlauncher-1.0.55.apk",
   "notes": "• Dưới ô thời tiết luôn có dòng tóm tắt mấy giờ tới (vd: Chiều 31° · không mưa, Tối mưa 60%); sắp mưa hoặc UV cao thì đổi thành cảnh báo màu.\n• Bấm vào ô thời tiết: làm mới + xem dự báo 12 giờ và các ngày tới."
 }
