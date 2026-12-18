@@ -1,5 +1,5 @@
 {
-  "version": "1.0.62",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.62/Carlauncher-1.0.62.apk",
-  "notes": "• Sửa \"Thử giọng\": cài giọng xong bấm Thử giọng là kiểm tra lại ngay.\n• Tự dùng giọng Google nếu bộ giọng mặc định của màn bị lỗi.\n• (1.0.61) Đổi kiểu đồng hồ, la bàn, thời tiết, tốc độ: chạm để đổi, giữ để chọn."
+  "version": "1.0.63",
+  "apk": "apk/Carlauncher-1.0.63.apk",
+  "notes": "• Giọng đọc: máy từ chối tiếng Việt thì app tự tìm giọng tiếng Việt đã tải (Giọng nói I–V).\n• Xe đỗ vẫn đổi kiểu tốc độ được: chạm để xem kiểu mới 4 giây; giữ để chọn (có nút Xoá thời gian đỗ)."
 }
