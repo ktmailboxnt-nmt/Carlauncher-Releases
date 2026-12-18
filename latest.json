@@ -1,5 +1,5 @@
 {
   "version": "1.0.59",
-  "apk": "apk/Carlauncher-1.0.59.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.59/Carlauncher-1.0.59.apk",
   "notes": "• Dẫn đường: hết báo \"Đã đến nơi\" khi còn xa (giờ phải vừa gần điểm đến vừa còn ít đường theo tuyến).\n• Sửa văng app trên điện thoại có Bluetooth; Back 2 lần mới thoát."
 }
