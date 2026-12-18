@@ -1,5 +1,5 @@
 {
-  "version": "1.0.63",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.63/Carlauncher-1.0.63.apk",
-  "notes": "• Giọng đọc: máy từ chối tiếng Việt thì app tự tìm giọng tiếng Việt đã tải (Giọng nói I–V).\n• Xe đỗ vẫn đổi kiểu tốc độ được: chạm để xem kiểu mới 4 giây; giữ để chọn (có nút Xoá thời gian đỗ)."
+  "version": "1.0.64",
+  "apk": "apk/Carlauncher-1.0.64.apk",
+  "notes": "• Thêm nhiều kiểu: 24 đồng hồ, 23 la bàn, 25 thời tiết, 23 tốc độ (trống số lăn, radar, khối kính…).\n• Giữ vào đồng hồ / la bàn / thời tiết / tốc độ để chọn kiểu."
 }
