@@ -1,5 +1,5 @@
 {
   "version": "1.0.67",
-  "apk": "apk/Carlauncher-1.0.67.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.67/Carlauncher-1.0.67.apk",
   "notes": "• Thêm 15 kiểu la bàn, 15 kiểu thời tiết, 10 kiểu tốc độ\n• Cài đặt → \"Chế độ nhẹ\": tắt hiệu ứng phát sáng cho màn yếu (máy RAM thấp tự bật)"
 }
