@@ -1,5 +1,5 @@
 {
   "version": "1.0.63",
-  "apk": "apk/Carlauncher-1.0.63.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.63/Carlauncher-1.0.63.apk",
   "notes": "• Giọng đọc: máy từ chối tiếng Việt thì app tự tìm giọng tiếng Việt đã tải (Giọng nói I–V).\n• Xe đỗ vẫn đổi kiểu tốc độ được: chạm để xem kiểu mới 4 giây; giữ để chọn (có nút Xoá thời gian đỗ)."
 }
