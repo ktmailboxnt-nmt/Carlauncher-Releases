@@ -1,5 +1,5 @@
 {
-  "version": "1.0.56",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.56/Carlauncher-1.0.56.apk",
-  "notes": "• Dùng được trên điện thoại kẹp taplo: toàn màn hình, giữ màn sáng, nút Back thoát ra.\n• Điện thoại: rời app mà không cắm sạc thì tắt GPS cho đỡ hao pin.\n• Dưới ô thời tiết có tóm tắt mấy giờ tới."
+  "version": "1.0.57",
+  "apk": "apk/Carlauncher-1.0.57.apk",
+  "notes": "• Sửa lỗi không cài được trên điện thoại Vivo/Oppo (báo thiếu chứng chỉ nhà phát triển).\n• Dùng được trên điện thoại kẹp taplo: toàn màn hình, giữ màn sáng, nút Back thoát ra; rời app mà không cắm sạc thì tắt GPS."
 }
