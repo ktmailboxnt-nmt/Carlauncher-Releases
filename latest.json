@@ -1,5 +1,5 @@
 {
   "version": "1.0.58",
-  "apk": "apk/Carlauncher-1.0.58.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.58/Carlauncher-1.0.58.apk",
   "notes": "• Sửa lỗi văng app trên điện thoại có Bluetooth.\n• Điện thoại: bấm Back 2 lần mới thoát (tránh vuốt mép nhầm).\n• Cài được trên Vivo/Oppo."
 }
