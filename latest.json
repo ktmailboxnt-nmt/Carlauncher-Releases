@@ -1,5 +1,5 @@
 {
-  "version": "1.0.61",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.61/Carlauncher-1.0.61.apk",
-  "notes": "• Màn chính đổi kiểu được: đồng hồ (13 kiểu), la bàn (13), thời tiết (13), tốc độ (17).\n• Chạm vào đồng hồ / la bàn / tốc độ để đổi kiểu; giữ để mở bảng chọn có ô xem trước.\n• Thời tiết: chạm xem chi tiết, giữ để chọn kiểu."
+  "version": "1.0.62",
+  "apk": "apk/Carlauncher-1.0.62.apk",
+  "notes": "• Sửa \"Thử giọng\": cài giọng xong bấm Thử giọng là kiểm tra lại ngay.\n• Tự dùng giọng Google nếu bộ giọng mặc định của màn bị lỗi.\n• (1.0.61) Đổi kiểu đồng hồ, la bàn, thời tiết, tốc độ: chạm để đổi, giữ để chọn."
 }
