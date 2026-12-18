@@ -1,5 +1,5 @@
 {
-  "version": "1.0.59",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.59/Carlauncher-1.0.59.apk",
-  "notes": "• Dẫn đường: hết báo \"Đã đến nơi\" khi còn xa (giờ phải vừa gần điểm đến vừa còn ít đường theo tuyến).\n• Sửa văng app trên điện thoại có Bluetooth; Back 2 lần mới thoát."
+  "version": "1.0.60",
+  "apk": "apk/Carlauncher-1.0.60.apk",
+  "notes": "• Chỉ đường: nếu máy thiếu giọng tiếng Việt sẽ báo và mở trang cài giọng.\n• Thêm nút \"🔊 Thử giọng\" cạnh công tắc Giọng đọc.\n• Hết báo \"Đã đến nơi\" khi còn xa."
 }
