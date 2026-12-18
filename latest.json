@@ -1,5 +1,5 @@
 {
-  "version": "1.0.67",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.67/Carlauncher-1.0.67.apk",
-  "notes": "• Thêm 15 kiểu la bàn, 15 kiểu thời tiết, 10 kiểu tốc độ\n• Cài đặt → \"Chế độ nhẹ\": tắt hiệu ứng phát sáng cho màn yếu (máy RAM thấp tự bật)"
+  "version": "1.0.68",
+  "apk": "apk/Carlauncher-1.0.68.apk",
+  "notes": "• Cài đặt → \"Bố cục màn chính\": 6 kiểu chia màn (chia đôi, 3 cột, trái 1 phải 2, trên 1 dưới 2, 4 ô, bản đồ + ô nổi). Giữ vào một ô để đổi nội dung ô đó\n• Hỗ trợ Android Box: tự co giãn theo cỡ màn, báo khi máy không có GPS, Cài đặt hiện thông tin máy"
 }
