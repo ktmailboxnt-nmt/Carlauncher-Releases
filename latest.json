@@ -1,5 +1,5 @@
 {
   "version": "1.0.69",
-  "apk": "apk/Carlauncher-1.0.69.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.69/Carlauncher-1.0.69.apk",
   "notes": "Sửa lỗi chia màn hình: ảnh nền cũ không đổi theo bố cục. Các ô tách rõ, bo góc, có viền; bản đồ hiện rõ."
 }
