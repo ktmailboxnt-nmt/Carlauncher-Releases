@@ -1,6 +1,6 @@
 {
-  "version": "1.0.76",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.76/Carlauncher-1.0.76.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.76/Carlauncher-phone-1.0.76.apk",
-  "notes": "• Sửa lỗi dẫn đường trong app báo \"Không tìm được đường (mạng?)\" (lỗi từ bản 1.0.71).\n• Biển tốc độ giới hạn lấy miễn phí từ bản đồ OpenStreetMap, hiện cả khi không dẫn đường. Đường nội bộ / chưa có số thì báo \"không có dữ liệu tốc độ\". Cảnh báo quá tốc độ có nháy đỏ + tiếng bíp. Bật/tắt trong Cài đặt.\n• Ô \"Giao diện như đầu\" có thời tiết và dùng ảnh nền toàn cảnh."
+  "version": "1.0.77",
+  "apk": "apk/Carlauncher-1.0.77.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.0.77.apk",
+  "notes": "• Sửa: phóng to YouTube (XemSach) rồi không thoát ra được. Bấm Home là tự thu nhỏ; có nút \"Thu nhỏ\" / \"Thoát toàn màn\" to rõ.\n• Sửa: đổi về bố cục mặc định mà ô YouTube vẫn nổi đè lên màn chính.\n• XemSach trong Launcher tự dừng khi app khác bắt đầu phát (không chạy trùng 2 tiếng). Máy có app XemSach riêng thì nút ▶ hỏi dùng app nào.\n• Chia màn: thanh dưới nhỏ gọn, các ô cao hơn.\n• Màn vuông / cao hơn (VF3, 1024×600…): tự kéo kín màn, không còn dải đen.\n• Thẻ rẽ khi dẫn đường kiểu kính trong.\n• Biển tốc độ giới hạn tải dữ liệu ngay cả khi xe đang đứng.\n• Cài đặt có mục Phiên bản · Nhật ký cập nhật."
 }
