@@ -1,6 +1,6 @@
 {
   "version": "1.0.78",
-  "apk": "apk/Carlauncher-1.0.78.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.0.78.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.78/Carlauncher-1.0.78.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.78/Carlauncher-phone-1.0.78.apk",
   "notes": "• Biển tốc độ giới hạn: thêm máy chủ dự phòng (4 máy), máy chủ quá tải thì tự đổi máy khác.\n• Không tải được dữ liệu tốc độ thì hiện biển xám báo rõ.\n• (Từ 1.0.77) Thoát YouTube phóng to bằng nút Home / nút Thu nhỏ; XemSach không chạy trùng; chia màn thanh dưới gọn hơn; màn vuông (VF3) kín màn; thẻ rẽ kiểu kính; Cài đặt có Nhật ký cập nhật."
 }
