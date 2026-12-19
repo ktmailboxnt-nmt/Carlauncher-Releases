@@ -1,6 +1,6 @@
 {
-  "version": "1.0.81",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.81/Carlauncher-1.0.81.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.81/Carlauncher-phone-1.0.81.apk",
-  "notes": "• Đổi về bố cục chính khi đang xem XemSach: không tắt nữa mà phát nền tiếp, điều khiển bằng nút nhạc ở thanh dưới; bấm ▶ để mở lại đúng video.\n• (Từ 1.0.80) Biển tốc độ ước tính theo luật VN (≈, ghi rõ \"Ước tính theo bản đồ · Hãy quan sát biển báo thật\"); thẻ rẽ kính mờ tối dễ đọc."
+  "version": "1.0.82",
+  "apk": "apk/Carlauncher-1.0.82.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.0.82.apk",
+  "notes": "• Biển tốc độ: đổi sang nguồn dữ liệu đường Valhalla (ổn định, trả lời dưới 1 giây) thay cho máy chủ cũ hay hỏng.\n• Ước tính chính xác hơn: biết loại đường, số làn, 1 chiều / 2 chiều, trong hay ngoài khu dân cư. Đoạn có biển thật trên bản đồ thì hiện biển thật.\n• (Từ 1.0.81) Đổi về bố cục chính khi đang xem XemSach: phát nền tiếp, không tắt."
 }
