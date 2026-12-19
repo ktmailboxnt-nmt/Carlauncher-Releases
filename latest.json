@@ -1,6 +1,6 @@
 {
   "version": "1.0.81",
-  "apk": "apk/Carlauncher-1.0.81.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.0.81.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.81/Carlauncher-1.0.81.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.81/Carlauncher-phone-1.0.81.apk",
   "notes": "• Đổi về bố cục chính khi đang xem XemSach: không tắt nữa mà phát nền tiếp, điều khiển bằng nút nhạc ở thanh dưới; bấm ▶ để mở lại đúng video.\n• (Từ 1.0.80) Biển tốc độ ước tính theo luật VN (≈, ghi rõ \"Ước tính theo bản đồ · Hãy quan sát biển báo thật\"); thẻ rẽ kính mờ tối dễ đọc."
 }
