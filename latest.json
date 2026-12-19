@@ -1,6 +1,6 @@
 {
-  "version": "1.0.77",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.77/Carlauncher-1.0.77.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.77/Carlauncher-phone-1.0.77.apk",
-  "notes": "• Sửa: phóng to YouTube (XemSach) rồi không thoát ra được. Bấm Home là tự thu nhỏ; có nút \"Thu nhỏ\" / \"Thoát toàn màn\" to rõ.\n• Sửa: đổi về bố cục mặc định mà ô YouTube vẫn nổi đè lên màn chính.\n• XemSach trong Launcher tự dừng khi app khác bắt đầu phát (không chạy trùng 2 tiếng). Máy có app XemSach riêng thì nút ▶ hỏi dùng app nào.\n• Chia màn: thanh dưới nhỏ gọn, các ô cao hơn.\n• Màn vuông / cao hơn (VF3, 1024×600…): tự kéo kín màn, không còn dải đen.\n• Thẻ rẽ khi dẫn đường kiểu kính trong.\n• Biển tốc độ giới hạn tải dữ liệu ngay cả khi xe đang đứng.\n• Cài đặt có mục Phiên bản · Nhật ký cập nhật."
+  "version": "1.0.78",
+  "apk": "apk/Carlauncher-1.0.78.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.0.78.apk",
+  "notes": "• Biển tốc độ giới hạn: thêm máy chủ dự phòng (4 máy), máy chủ quá tải thì tự đổi máy khác.\n• Không tải được dữ liệu tốc độ thì hiện biển xám báo rõ.\n• (Từ 1.0.77) Thoát YouTube phóng to bằng nút Home / nút Thu nhỏ; XemSach không chạy trùng; chia màn thanh dưới gọn hơn; màn vuông (VF3) kín màn; thẻ rẽ kiểu kính; Cài đặt có Nhật ký cập nhật."
 }
