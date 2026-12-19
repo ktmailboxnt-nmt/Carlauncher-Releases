@@ -1,6 +1,6 @@
 {
   "version": "1.0.84",
-  "apk": "apk/Carlauncher-1.0.84.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.0.84.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.84/Carlauncher-1.0.84.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.84/Carlauncher-phone-1.0.84.apk",
   "notes": "• Thời tiết và tên địa danh tự cập nhật khi xe đi xa hơn 5 km (trước phải chờ 30 phút).\n• Biển tốc độ: 3 nút riêng — hiện biển, nháy đỏ, tiếng bíp (Tắt / Bíp 1 lần / Nhắc mỗi 15 giây); có ngay trong Cài đặt.\n• Ô \"Giao diện như đầu\" khi chia màn: kín ô, không còn dải đen; sửa kéo khe ngang."
 }
