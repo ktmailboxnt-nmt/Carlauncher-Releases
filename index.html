@@ -29,8 +29,21 @@
 <main>
   <h1>🚗 Carlauncher</h1>
   <div class="sub">App màn hình chính cho màn Android ô tô – miễn phí</div>
-  <a class="btn" id="dl" href="https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/latest">⬇ Tải app (APK)</a>
+  <a class="btn" id="dl" href="https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/latest">🚗 Tải bản màn ô tô</a>
+  <div class="ver">Cho màn Android trong xe (Zestech, Android box…) – đầy đủ tính năng</div>
+  <a class="btn" id="dlp" style="margin-top:14px" href="https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/latest">📱 Tải bản điện thoại (Android Auto)</a>
+  <div class="ver">Cài lên điện thoại, cắm xe có Android Auto là dùng được</div>
   <div class="ver" id="ver">Bản mới nhất</div>
+
+  <div class="card">
+    <h2>Chọn bản nào?</h2>
+    <ul>
+      <li><b>Bản màn ô tô</b>: xe có màn hình Android (cài app được trên màn). Có đủ: điều khiển nhạc mọi app, đọc cảnh báo Vietmap/Waze…</li>
+      <li><b>Bản điện thoại</b>: xe chỉ có Android Auto, cài lên điện thoại rồi cắm dây. Bản này bỏ quyền "đọc thông báo" và "Trợ năng" để Google không chặn khi cài, nên không điều khiển nhạc app khác.</li>
+      <li>Nếu điện thoại báo <b>"Đã chặn ứng dụng"</b>: mở CH Play → ảnh đại diện → Play Protect → ⚙ → tắt "Quét ứng dụng bằng Play Protect", cài xong bật lại.</li>
+      <li>Android Auto cần bật một lần: Cài đặt điện thoại → Android Auto → bấm 10 lần vào "Phiên bản" → ⋮ → Cài đặt nhà phát triển → tick <b>"Nguồn không xác định"</b>.</li>
+    </ul>
+  </div>
 
   <div class="card">
     <h2>Có gì trong app</h2>
@@ -47,7 +60,7 @@
   <div class="card">
     <h2>Cách cài</h2>
     <ol>
-      <li>Bấm nút <b>Tải app</b> ở trên (mở bằng trình duyệt trên màn xe, hoặc tải về USB).</li>
+      <li>Bấm nút <b>Tải</b> đúng bản ở trên (mở bằng trình duyệt trên màn xe, hoặc tải về USB).</li>
       <li>Mở file vừa tải. Máy hỏi thì cho phép <b>"Cài app không rõ nguồn"</b>.</li>
       <li>Cài xong bấm nút Home → chọn <b>Carlauncher</b> → <b>Luôn luôn</b> để làm màn hình chính.</li>
     </ol>
@@ -63,6 +76,7 @@
 <script>
 fetch('latest.json?t=' + Date.now()).then(r => r.json()).then(j => {
   if (j.apk && /^https?:/.test(j.apk)) document.getElementById('dl').href = j.apk;
+  if (j.apk_phone && /^https?:/.test(j.apk_phone)) document.getElementById('dlp').href = j.apk_phone;
   document.getElementById('ver').textContent = 'Bản ' + j.version;
   if (j.notes) { document.getElementById('notes').textContent = j.notes; document.getElementById('newsCard').style.display = ''; }
 }).catch(() => {});

@@ -1,5 +1,6 @@
 {
-  "version": "1.0.74",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.74/Carlauncher-1.0.74.apk",
-  "notes": "Ô chia màn chọn được Giao diện như đầu (đường 3D). Chọn bố cục xong app hỏi từng ô hiện gì. Android Auto bản thử: bản đồ, thẻ rẽ, tốc độ, biển báo trên màn xe."
+  "version": "1.0.75",
+  "apk": "apk/Carlauncher-1.0.75.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.0.75.apk",
+  "notes": "Từ bản này có 2 bản:\n• Bản màn ô tô (Carlauncher-X.apk): đầy đủ tính năng, cài cho màn Android trong xe (Zestech, Android box…).\n• Bản điện thoại (Carlauncher-phone-X.apk): cài lên điện thoại để dùng Android Auto. Bỏ quyền đọc thông báo và Trợ năng nên Google Play Protect không chặn khi cài. Bản này không điều khiển nhạc app khác, không đọc cảnh báo Vietmap/Waze.\n\nMới: khi đỗ xe, ô tốc độ giữ kiểu đồng hồ bạn chọn, hiện chữ P (đổi màu theo kiểu) và thời gian đỗ."
 }
