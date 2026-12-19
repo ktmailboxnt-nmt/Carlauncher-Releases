@@ -1,5 +1,5 @@
 {
-  "version": "1.0.73",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.73/Carlauncher-1.0.73.apk",
-  "notes": "Bản thử: đọc biển tốc độ / cảnh báo từ cửa sổ nổi của Vietmap, Waze (Cài đặt → 🧪 Thử đọc cảnh báo Vietmap / Waze)."
+  "version": "1.0.74",
+  "apk": "apk/Carlauncher-1.0.74.apk",
+  "notes": "Ô chia màn chọn được Giao diện như đầu (đường 3D). Chọn bố cục xong app hỏi từng ô hiện gì. Android Auto bản thử: bản đồ, thẻ rẽ, tốc độ, biển báo trên màn xe."
 }
