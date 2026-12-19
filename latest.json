@@ -1,5 +1,5 @@
 {
   "version": "1.0.71",
-  "apk": "apk/Carlauncher-1.0.71.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.71/Carlauncher-1.0.71.apk",
   "notes": "Dẫn đường: thẻ rẽ to giữa màn và trong ô bản đồ, biển tốc độ giới hạn + cảnh báo quá tốc độ, bản đồ nghiêng 3D khi dẫn đường (chia màn)."
 }
