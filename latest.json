@@ -1,6 +1,6 @@
 {
-  "version": "1.0.79",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.79/Carlauncher-1.0.79.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.79/Carlauncher-phone-1.0.79.apk",
-  "notes": "• Sửa lỗi XemSach trong Launcher chỉ phát được vài giây rồi im (lỗi từ bản 1.0.77).\n• (Từ 1.0.78) Biển tốc độ giới hạn dùng 4 máy chủ dự phòng, báo rõ khi không tải được.\n• (Từ 1.0.77) Thoát YouTube phóng to bằng Home / nút Thu nhỏ; chia màn thanh dưới gọn hơn; màn vuông (VF3) kín màn; thẻ rẽ kiểu kính; Cài đặt có Nhật ký cập nhật."
+  "version": "1.0.80",
+  "apk": "apk/Carlauncher-1.0.80.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.0.80.apk",
+  "notes": "• Biển tốc độ: đường chưa có số trên bản đồ thì app ước tính theo luật tốc độ VN (biển viền cam có dấu ≈, ghi \"Ước tính theo bản đồ · Hãy quan sát biển báo thật\", không kêu bíp).\n• Biển tốc độ: thử nhiều lần, xoay vòng máy chủ → tải dữ liệu ổn định hơn.\n• Thẻ rẽ: sửa nền thẻ bị mất (quá trong) → kính mờ tối, dễ đọc.\n• (Từ 1.0.79) Sửa XemSach trong Launcher phát vài giây rồi im."
 }
