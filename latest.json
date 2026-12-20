@@ -1,6 +1,6 @@
 {
   "version": "1.0.85",
-  "apk": "https://raw.githubusercontent.com/ktmailboxnt-nmt/Carlauncher-Releases/main/apk/Carlauncher-1.0.85.apk",
-  "apk_phone": "https://raw.githubusercontent.com/ktmailboxnt-nmt/Carlauncher-Releases/main/apk/Carlauncher-phone-1.0.85.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.85/Carlauncher-1.0.85.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.85/Carlauncher-phone-1.0.85.apk",
   "notes": "• Thêm kiểu bản đồ \"Đơn giản\" giống Google Maps: nền nhạt, đường trắng, đường lớn vàng, bớt tên quán xá; tự đổi sáng/tối theo ngày đêm\n• Chọn trong Cài đặt → Kiểu bản đồ, hoặc bấm giữ nút ◐ trên bản đồ"
 }
