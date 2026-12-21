@@ -35,6 +35,11 @@ jobs:
             if [ -n "$PH" ] && [ -f "$PH" ]; then cp "$PH" "/tmp/Carlauncher-phone-$V.apk"; EXTRA="/tmp/Carlauncher-phone-$V.apk"; fi
             gh release create "$TAG" "$SRC" $EXTRA --title "Carlauncher $V" --notes-file /tmp/notes.txt --target "$GITHUB_SHA" --latest
           fi
+          # Release đã có mà thiếu bản điện thoại → gắn thêm
+          PF="apk/Carlauncher-phone-$V.apk"
+          if [ -f "$PF" ] && ! gh release view "$TAG" --json assets -q '.assets[].name' | grep -qx "Carlauncher-phone-$V.apk"; then
+            gh release upload "$TAG" "$PF" --clobber
+          fi
           PURL="https://github.com/${{ github.repository }}/releases/download/$TAG/Carlauncher-phone-$V.apk"
           PH=$(jq -r '.apk_phone // empty' latest.json)
           if [ "$APK" != "$URL" ] || { [ -n "$PH" ] && [ "$PH" != "$PURL" ]; }; then
