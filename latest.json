@@ -1,6 +1,6 @@
 {
-  "version": "1.0.85",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.85/Carlauncher-1.0.85.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.85/Carlauncher-phone-1.0.85.apk",
-  "notes": "• Thêm kiểu bản đồ \"Đơn giản\" giống Google Maps: nền nhạt, đường trắng, đường lớn vàng, bớt tên quán xá; tự đổi sáng/tối theo ngày đêm\n• Chọn trong Cài đặt → Kiểu bản đồ, hoặc bấm giữ nút ◐ trên bản đồ"
+  "version": "1.0.86",
+  "apk": "apk/Carlauncher-1.0.86.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.0.86.apk",
+  "notes": "• 🚗 Showroom: xe của bạn trên bệ trong phòng trưng bày, lời chào theo buổi + thời tiết; chọn làm màn chính (Cài đặt → Giao diện) hoặc bấm nút 🧩\n• 5 nền showroom tự đổi theo giờ; 179 mẫu xe (Pajero, Kona xoay 360°, xe khác 4 hướng)\n• 🧩 Nút Bố cục ở thanh dưới; bấm Home về màn chính\n• 🔢 Biển số xe Việt Nam trên đuôi xe\n• 🚗 Chuyến đi theo mỗi lần nổ máy + tổng hôm nay; ↩ quay về chỗ bắt đầu\n• ⛽ Có OBD: xăng tách lúc nổ máy đứng yên / lúc chạy / tổng\n• ⚙ Cài đặt chia 6 tab; góp ý gửi kèm ảnh"
 }
