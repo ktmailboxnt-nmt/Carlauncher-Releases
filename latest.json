@@ -1,6 +1,6 @@
 {
-  "version": "1.0.97",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.97/Carlauncher-1.0.97.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.97/Carlauncher-phone-1.0.97.apk",
-  "notes": "• OBD đọc đủ tiêu hao, tải máy, bướm ga, khí nạp\n• Thời tiết / địa danh cập nhật cả khi Waze che màn\n• Đọc chỉ dẫn cửa sổ Waze, hỗ trợ Waze Mod (biển tốc độ, cảnh báo)\n• Showroom: ô Chỉ đường, chỉnh dài / rộng ô kính, dời / ẩn giờ, la bàn, thời tiết"
+ "version": "1.0.98",
+ "apk": "apk/Carlauncher-1.0.98.apk",
+ "apk_phone": "apk/Carlauncher-phone-1.0.98.apk",
+ "notes": "• XemSach không tự dừng khi mở bản đồ to / đổi bố cục\n• Đọc Waze toàn màn: khoảng cách, tên đường, giờ tới, biển tốc độ\n• Số vòng tua OBD không đè đồng hồ tốc độ\n• Cài đặt → Bản đồ: mục Waze Mod (tải / cập nhật từ wazemod.io.vn)"
 }
