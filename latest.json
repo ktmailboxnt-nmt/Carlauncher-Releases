@@ -1,6 +1,6 @@
 {
   "version": "1.0.88",
-  "apk": "apk/Carlauncher-1.0.88.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.0.88.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.88/Carlauncher-1.0.88.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.88/Carlauncher-phone-1.0.88.apk",
   "notes": "• ⚠ OBD: mã lỗi động cơ có giải thích tiếng Việt + lỗi chờ (mới chớm, chưa sáng đèn check)\n• 🔍 OBD: dò lỗi các hộp điều khiển (ABS, túi khí, hộp số…), xoá lỗi từng hộp — Cài đặt → Xe OBD2\n• (1.0.87: màn đỗ theo OBD, sửa báo nhầm C0300)"
 }
