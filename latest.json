@@ -1,6 +1,6 @@
 {
-  "version": "1.0.87",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.87/Carlauncher-1.0.87.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.87/Carlauncher-phone-1.0.87.apk",
-  "notes": "• 🅿 Có OBD: đứng yên 1 phút là hiện màn đỗ (P + thời gian đỗ), không cần GPS (đậu trong hầm, nhà xe)\n• OBD: sửa báo nhầm mã lỗi C0300 (xe không có lỗi thật)\n• (Bản 1.0.86: Showroom, nút Bố cục, biển số, chuyến theo lần nổ máy, xăng OBD đứng yên / lúc chạy…)"
+  "version": "1.0.88",
+  "apk": "apk/Carlauncher-1.0.88.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.0.88.apk",
+  "notes": "• ⚠ OBD: mã lỗi động cơ có giải thích tiếng Việt + lỗi chờ (mới chớm, chưa sáng đèn check)\n• 🔍 OBD: dò lỗi các hộp điều khiển (ABS, túi khí, hộp số…), xoá lỗi từng hộp — Cài đặt → Xe OBD2\n• (1.0.87: màn đỗ theo OBD, sửa báo nhầm C0300)"
 }
