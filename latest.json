@@ -1,6 +1,6 @@
 {
-  "version": "1.0.86",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.86/Carlauncher-1.0.86.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.86/Carlauncher-phone-1.0.86.apk",
-  "notes": "• 🚗 Showroom: xe của bạn trên bệ trong phòng trưng bày, lời chào theo buổi + thời tiết; chọn làm màn chính (Cài đặt → Giao diện) hoặc bấm nút 🧩\n• 5 nền showroom tự đổi theo giờ; 179 mẫu xe (Pajero, Kona xoay 360°, xe khác 4 hướng)\n• 🧩 Nút Bố cục ở thanh dưới; bấm Home về màn chính\n• 🔢 Biển số xe Việt Nam trên đuôi xe\n• 🚗 Chuyến đi theo mỗi lần nổ máy + tổng hôm nay; ↩ quay về chỗ bắt đầu\n• ⛽ Có OBD: xăng tách lúc nổ máy đứng yên / lúc chạy / tổng\n• ⚙ Cài đặt chia 6 tab; góp ý gửi kèm ảnh"
+  "version": "1.0.87",
+  "apk": "apk/Carlauncher-1.0.87.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.0.87.apk",
+  "notes": "• 🅿 Có OBD: đứng yên 1 phút là hiện màn đỗ (P + thời gian đỗ), không cần GPS (đậu trong hầm, nhà xe)\n• OBD: sửa báo nhầm mã lỗi C0300 (xe không có lỗi thật)\n• (Bản 1.0.86: Showroom, nút Bố cục, biển số, chuyến theo lần nổ máy, xăng OBD đứng yên / lúc chạy…)"
 }
