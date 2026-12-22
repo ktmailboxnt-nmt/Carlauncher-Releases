@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.1.0/Carlauncher-1.1.0.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.1.0/Carlauncher-phone-1.1.0.apk",
-  "notes": "• Showroom: chạm đồng hồ / la bàn / thời tiết để đổi kiểu (như màn chính)\n• Mở XemSach từ Showroom: thu nhỏ là quay lại Showroom, nhạc vẫn phát; bấm Home không tắt nhạc"
+ "version": "1.1.1",
+ "apk": "apk/Carlauncher-1.1.1.apk",
+ "apk_phone": "apk/Carlauncher-phone-1.1.1.apk",
+ "notes": "• Nhật ký: nút \"Gửi về nhà phát triển\" gửi thẳng, khỏi chụp màn hình\n• XemSach phát nền: bị dừng khi thu nhỏ / bị che thì tự phát lại"
 }
