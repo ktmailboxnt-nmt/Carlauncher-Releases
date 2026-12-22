@@ -1,6 +1,6 @@
 {
-  "version": "1.0.89",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.89/Carlauncher-1.0.89.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.89/Carlauncher-phone-1.0.89.apk",
-  "notes": "• 🚗 Nút nhỏ Showroom cạnh nút nhạc; Bố cục có thêm Showroom\n• Showroom: ô nhạc dùng XemSach (giữ tay để đổi), tốc độ từ OBD khi chưa có GPS, vuốt xoay xe không bị lật trang\n• Sửa không hiện bàn phím khi nhập biển số\n• OBD: dò hộp điều khiển đọc được nhiều hơn; dò xong thông số không bị mất"
+  "version": "1.0.90",
+  "apk": "apk/Carlauncher-1.0.90.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.0.90.apk",
+  "notes": "• Sửa XemSach bị che không xem được khi mở từ Showroom / bản đồ to; ô YouTube nổi không bị nút bản đồ đè\n• Showroom: nút ⏯ luôn phát / dừng; bấm Dẫn đường / XemSach tự rời Showroom\n• (1.0.89: nút Showroom, ô nhạc XemSach, tốc độ OBD trong Showroom, bàn phím biển số, dò OBD tốt hơn)"
 }
