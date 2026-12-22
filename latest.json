@@ -1,6 +1,6 @@
 {
-  "version": "1.0.93",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.93/Carlauncher-1.0.93.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.0.93/Carlauncher-phone-1.0.93.apk",
-  "notes": "• ⛽ Nổ máy đứng yên tốn bao nhiêu L/giờ (màn đỗ xe + bảng chuyến), bình quân L/100 km\n• 🚗 Showroom: xe 4 hướng bật / tắt đèn được; biển số không trôi, hoà ánh sáng với xe\n• Showroom: ô số liệu / lời chào không bị cắt; dòng gợi ý chỉ hiện 3 phút"
+  "version": "1.0.94",
+  "apk": "apk/Carlauncher-1.0.94.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.0.94.apk",
+  "notes": "• 🎬 Xem video XemSach ngay trên Showroom: giữ tay vào ô kính → Xem video (Nhỏ / Vừa / To), kéo dải dưới để dời, kéo góc trái dưới để đổi cỡ\n• 🚗 Showroom: thêm ô kính nhỏ thứ 3 góc trái dưới\n• ⛽ Màn đỗ xe: xăng hao lúc đứng yên + L/giờ\n• OBD: sau khi dò hộp không mất kết nối cáp"
 }
