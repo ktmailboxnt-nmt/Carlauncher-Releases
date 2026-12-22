@@ -2,9 +2,15 @@
   "packs": {
     "_default": {
       "file": "_default.zip",
-      "size": 2041420,
-      "ver": 3,
+      "size": 951783,
+      "ver": 4,
       "name": "Mitsubishi Pajero Sport"
+    },
+    "hyundai-kona-xanh-la": {
+      "file": "hyundai-kona-xanh-la.zip",
+      "size": 1148923,
+      "ver": 1,
+      "name": "Hyundai Kona xanh lá"
     }
   }
 }
