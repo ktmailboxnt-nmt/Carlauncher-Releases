@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.1.4/Carlauncher-1.1.4.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.1.4/Carlauncher-phone-1.1.4.apk",
-  "notes": "• Tối ưu: mát máy, đỡ tốn RAM (Showroom đứng yên vẽ chậm lại, bị che thì ngừng)\n• XemSach phát nền hết giật nhạc\n• Đỗ xe máy vẫn nổ (OBD): hiện vòng tua"
+ "version": "1.1.5",
+ "apk": "apk/Carlauncher-1.1.5.apk",
+ "apk_phone": "apk/Carlauncher-phone-1.1.5.apk",
+ "notes": "• OBD ắc quy: % pin lúc bật chìa (chưa nổ máy), sức khoẻ bình lúc đề, báo sạc yếu; lịch sử ở Cài đặt → Xe OBD2 → Ắc quy"
 }
