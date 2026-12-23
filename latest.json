@@ -1,6 +1,1 @@
-{
-  "version": "1.1.6",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.1.6/Carlauncher-1.1.6.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.1.6/Carlauncher-phone-1.1.6.apk",
-  "notes": "• Android Auto: XemSach trên màn xe (chỉ hiện hình khi xe đứng yên)\n• Bù tốc độ cho giống taplo (Cài đặt → Giao diện)\n• Ắc quy: chỉ ước % khi xe đã nghỉ ≥ 30 phút\n• Sửa bản đồ không hiện ở bố cục chia màn"
-}
+{"version": "1.1.7", "apk": "apk/Carlauncher-1.1.7.apk", "apk_phone": "apk/Carlauncher-phone-1.1.7.apk", "notes": "Bỏ chặn video XemSach khi xe chạy trên Android Auto"}
