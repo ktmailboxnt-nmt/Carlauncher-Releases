@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "apk": "apk/Carlauncher-1.2.0.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.2.0.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.0/Carlauncher-1.2.0.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.0/Carlauncher-phone-1.2.0.apk",
   "notes": "• Lời chào mới: hơn 240 câu ngộ ngộ, tình cảm, hỏi thăm, thời tiết, ngày lễ; mỗi lần mở một câu khác, mỗi tuần có thêm câu mới\n• Nhập tên để xe gọi bạn (Cài đặt → Chung)\n• Ngày đáng nhớ: sinh nhật, ngày cưới, ngày giỗ, ngày mua xe, đăng kiểm / bảo hiểm, dương lịch hoặc âm lịch. Xe nhắc trước, đúng ngày vui có pháo giấy, tim bay\n• Tên và ngày chỉ lưu trong màn hình xe, không gửi lên mạng\n• Hiệu ứng mở máy: đèn pha sáng đúng chỗ trên xe bạc, trắng"
 }
