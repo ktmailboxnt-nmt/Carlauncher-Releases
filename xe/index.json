@@ -188,8 +188,8 @@
     },
     "hyundai-accent": {
       "file": "hyundai-accent.zip",
-      "size": 2973140,
-      "ver": 2,
+      "size": 2724758,
+      "ver": 3,
       "name": "Hyundai Accent"
     },
     "hyundai-creta": {
@@ -230,8 +230,8 @@
     },
     "hyundai-santafe": {
       "file": "hyundai-santafe.zip",
-      "size": 3225193,
-      "ver": 2,
+      "size": 3530967,
+      "ver": 3,
       "name": "Hyundai Santafe"
     },
     "hyundai-stargazer": {
@@ -483,8 +483,8 @@
     },
     "nissan-almera": {
       "file": "nissan-almera.zip",
-      "size": 3120459,
-      "ver": 2,
+      "size": 2862315,
+      "ver": 3,
       "name": "Nissan Almera"
     },
     "nissan-kicks": {
@@ -591,8 +591,8 @@
     },
     "toyota-avanza": {
       "file": "toyota-avanza.zip",
-      "size": 3322693,
-      "ver": 2,
+      "size": 3316117,
+      "ver": 3,
       "name": "Toyota Avanza"
     },
     "toyota-camry": {
@@ -663,8 +663,8 @@
     },
     "toyota-vios": {
       "file": "toyota-vios.zip",
-      "size": 3011821,
-      "ver": 2,
+      "size": 3036949,
+      "ver": 3,
       "name": "Toyota Vios"
     },
     "toyota-wigo": {
@@ -675,8 +675,8 @@
     },
     "toyota-yaris-cross": {
       "file": "toyota-yaris-cross.zip",
-      "size": 3127040,
-      "ver": 2,
+      "size": 2886706,
+      "ver": 3,
       "name": "Toyota Yaris Cross"
     },
     "vinfast-fadil": {
@@ -747,8 +747,8 @@
     },
     "vinfast-vf3-be-kem": {
       "file": "vinfast-vf3-be-kem.zip",
-      "size": 2916119,
-      "ver": 2,
+      "size": 2649797,
+      "ver": 3,
       "name": "VinFast VF3 · Be kem"
     },
     "vinfast-vf3-cam": {
@@ -1047,8 +1047,8 @@
     },
     "vinfast-vfe34": {
       "file": "vinfast-vfe34.zip",
-      "size": 3045699,
-      "ver": 2,
+      "size": 3064453,
+      "ver": 3,
       "name": "Vinfast Vfe34"
     },
     "vinfast-vfe34-gsm": {
