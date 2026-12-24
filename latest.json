@@ -1,6 +1,6 @@
 {
   "version": "1.1.9",
-  "apk": "apk/Carlauncher-1.1.9.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.1.9.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.1.9/Carlauncher-1.1.9.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.1.9/Carlauncher-phone-1.1.9.apk",
   "notes": "Showroom: hơn 170 mẫu xe xoay 360° (bóng, đèn pha, biển số trước và sau) · cập nhật xong mời chọn xe rồi mở Showroom xem ngay, màn chính vẫn như cũ · gói xe mới tự tải"
 }
