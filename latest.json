@@ -1,6 +1,6 @@
 {
   "version": "1.2.2",
-  "apk": "apk/Carlauncher-1.2.2.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.2.2.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.2/Carlauncher-1.2.2.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.2/Carlauncher-phone-1.2.2.apk",
   "notes": "• Màn nào cũng đổi được bản đồ sang trái hoặc phải: Cài đặt → Giao diện → Bản đồ nằm bên\n• Màn hình dài: bản đồ và cảnh báo sang trái (gần người lái), tốc độ sang phải và to hơn; xe to ở chính giữa, đọc được biển số\n• Nền tự đổi theo thành phố xe đang ở: TP.HCM, Hà Nội, Đà Nẵng, Huế (cả nền Cổ điển lẫn Toàn cảnh)\n• Tốc độ trung bình của chuyến đi, không cần OBD\n• Tốc độ GPS chạy mượt hơn, bớt chập chờn khi sóng yếu\n• Nhận địa điểm từ điện thoại: Car Launcher tự dẫn đường, muốn Waze thì chọn trong Cài đặt\n• Waze Mod: mất kết nối thì tự nối lại"
 }
