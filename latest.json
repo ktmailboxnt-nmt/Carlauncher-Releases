@@ -1,6 +1,6 @@
 {
-  "version": "1.2.3",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.3/Carlauncher-1.2.3.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.3/Carlauncher-phone-1.2.3.apk",
-  "notes": "• Sửa \"Gửi lên xe\" báo không thấy xe, cả Android lẫn iPhone. iPhone: quét lại mã QR rồi lưu trang mới. Android: tải lại app Gửi lên xe\n• Lịch âm dương: chạm vào ngày tháng dưới đồng hồ. Có ngày âm, can chi, ngày lễ, ngày đáng nhớ của bạn\n• Lịch tự đổi giao diện theo dịp: Noel, Tết, 8/3, 30/4, 1/6, 27/7, 2/9, Trung thu, 20/10, Halloween, 20/11\n• Đúng ngày lễ có hình nhỏ ở hai đầu ngày tháng dưới đồng hồ"
+  "version": "1.2.4",
+  "apk": "apk/Carlauncher-1.2.4.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.2.4.apk",
+  "notes": "Icon lịch luôn hiện cạnh ngày tháng, gần lễ đổi sang icon lễ; lịch đủ 42 ngày lễ. Nền thành phố tự đổi theo nơi xe đang đi, bật sẵn cho mọi xe. Nền Nha Trang: xe to chạy chính giữa, đường rộng hơn. Hình đuôi Pajero Sport đã nắn thẳng. iPhone: chỉ dẫn đưa trang Gửi lên xe ra màn hình chính."
 }
