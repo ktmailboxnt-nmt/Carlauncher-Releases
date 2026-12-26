@@ -1,6 +1,6 @@
 {
-  "version": "1.2.4",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.4/Carlauncher-1.2.4.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.4/Carlauncher-phone-1.2.4.apk",
-  "notes": "Icon lịch luôn hiện cạnh ngày tháng, gần lễ đổi sang icon lễ; lịch đủ 42 ngày lễ. Nền thành phố tự đổi theo nơi xe đang đi, bật sẵn cho mọi xe. Nền Nha Trang: xe to chạy chính giữa, đường rộng hơn. Hình đuôi Pajero Sport đã nắn thẳng. iPhone: chỉ dẫn đưa trang Gửi lên xe ra màn hình chính."
+  "version": "1.2.5",
+  "apk": "apk/Carlauncher-1.2.5.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.2.5.apk",
+  "notes": "Xe to, chạy chính giữa đường ở mọi nền, đổi nền vẫn giữ nguyên cỡ. Đường ở nền thành phố rộng hơn. Sóng nhạc nổi lên trước xe."
 }
