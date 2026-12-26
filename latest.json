@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.0/Carlauncher-1.2.0.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.0/Carlauncher-phone-1.2.0.apk",
-  "notes": "• Lời chào mới: hơn 240 câu ngộ ngộ, tình cảm, hỏi thăm, thời tiết, ngày lễ; mỗi lần mở một câu khác, mỗi tuần có thêm câu mới\n• Nhập tên để xe gọi bạn (Cài đặt → Chung)\n• Ngày đáng nhớ: sinh nhật, ngày cưới, ngày giỗ, ngày mua xe, đăng kiểm / bảo hiểm, dương lịch hoặc âm lịch. Xe nhắc trước, đúng ngày vui có pháo giấy, tim bay\n• Tên và ngày chỉ lưu trong màn hình xe, không gửi lên mạng\n• Hiệu ứng mở máy: đèn pha sáng đúng chỗ trên xe bạc, trắng"
+  "version": "1.2.1",
+  "apk": "apk/Carlauncher-1.2.1.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.2.1.apk",
+  "notes": "• Màn hình dài: bản đồ và cảnh báo sang trái (gần người lái), tốc độ sang phải và to hơn; xe to ở chính giữa, đọc được biển số. Đổi bên trong Cài đặt → Giao diện\n• Nền tự đổi theo thành phố xe đang ở: TP.HCM, Hà Nội, Đà Nẵng, Huế (cả nền Cổ điển lẫn Toàn cảnh)\n• Tốc độ trung bình của chuyến đi, không cần OBD\n• Tốc độ GPS chạy mượt hơn, bớt chập chờn khi sóng yếu\n• Nhận địa điểm từ điện thoại: Car Launcher tự dẫn đường, muốn Waze thì chọn trong Cài đặt\n• Waze Mod: mất kết nối thì tự nối lại"
 }
