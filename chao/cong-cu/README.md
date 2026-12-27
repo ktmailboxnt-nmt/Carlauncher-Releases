@@ -16,6 +16,7 @@ Không bịa tin (giá xăng, luật mới, sự kiện). Không chép câu củ
 
 ## Nhóm
 `ngo` ngộ ngộ · `tinh` tình cảm · `hoi` hỏi thăm · `troi` thời tiết (bắt buộc `w=`) · `luc` theo lúc · `le` ngày lễ (bắt buộc `le=`)
+`bye` câu **tạm biệt lúc tắt máy** (lưu riêng ở mục `bye` của bank.json): thật ngắn, tiêu đề ≤ 38, dòng phụ ≤ 46 ký tự; dặn dò nhẹ (khoá cửa, mang đồ, ô, nghỉ ngơi). Mỗi tuần thêm được vài câu càng tốt.
 
 ## Điều kiện (nối bằng `;`, để trống = lúc nào cũng được)
 - `p=sang,trua,chieu,toi,khuya` buổi
