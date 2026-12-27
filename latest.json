@@ -1,6 +1,6 @@
 {
   "version": "1.2.6",
-  "apk": "apk/Carlauncher-1.2.6.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.2.6.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.6/Carlauncher-1.2.6.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.6/Carlauncher-phone-1.2.6.apk",
   "notes": "Hiệu ứng mở máy: xe về đúng cỡ, chờ màn sáng, chạy mỗi lần nổ máy. Ô thời tiết: chạm trái đổi kiểu, chạm phải xem chi tiết. Xe gọi bạn là bạn khi chưa nhập tên."
 }
