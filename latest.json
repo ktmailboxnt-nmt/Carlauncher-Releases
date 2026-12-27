@@ -1,6 +1,6 @@
 {
   "version": "1.2.7",
-  "apk": "apk/Carlauncher-1.2.7.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.2.7.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.7/Carlauncher-1.2.7.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.7/Carlauncher-phone-1.2.7.apk",
   "notes": "🌙 Hiệu ứng tắt máy: xe quay lại nhìn bạn, chớp đèn, chào tạm biệt mỗi lần một câu khác (Cài đặt → Giao diện)\n✨ Lúc tắt máy không còn hiện nhầm lời chào mở máy\n📦 Tự tải lại ảnh xoay của xe đang chọn\n🛠 Sửa lỗi văng app khi đóng Showroom"
 }
