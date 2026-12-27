@@ -1,4 +1,4 @@
-{"ver": 2, "date": "2026-12-24", "lines": [
+{"ver": 3, "date": "2026-12-24", "lines": [
 {"id": "4b60091e", "g": "ngo", "t": "Em mới học nói, nói sai đừng cười nha", "s": "Câu đầu tiên em thuộc là \"chào {ten}\""},
 {"id": "961427eb", "g": "ngo", "t": "Em có bốn chân mà chưa biết nhảy", "s": "Biết mỗi bài lăn bánh thôi {ten} ơi"},
 {"id": "78a47742", "g": "ngo", "t": "Tin nóng: {ten} vừa lên xe", "s": "Phóng viên bốn bánh đưa tin tại chỗ"},
@@ -13,7 +13,7 @@
 {"id": "f55d9906", "g": "tinh", "t": "Có những ngày chỉ cần ngồi yên", "s": "Em im lặng cùng {ten} cũng được"},
 {"id": "603a7c94", "g": "tinh", "p": ["toi"], "t": "Xong một ngày, {ten} làm tốt lắm", "s": "Phần đường về cứ để em lo êm"},
 {"id": "50bf342f", "g": "tinh", "dow": [7, 8], "t": "Đủ mặt cả nhà là em vui nhất", "s": "Xe chật một chút mà ấm"},
-{"id": "034a392b", "g": "hoi", "t": "Lâu rồi {ten} có gọi bạn cũ không?", "s": "Rủ bạn đi cà phê, em chở"},
+{"id": "034a392b", "g": "hoi", "t": "Lâu rồi {ten} có gọi ai thân không?", "s": "Rủ nhau đi cà phê, em chở"},
 {"id": "cff0e4bc", "g": "hoi", "t": "Mắt {ten} có mỏi không?", "s": "Nhìn xa một chút rồi mình hẵng đi"},
 {"id": "fc25cb16", "g": "hoi", "t": "Chai nước trong xe còn không {ten}?", "s": "Hết thì ghé mua, đừng để khát nha"},
 {"id": "8d1e1868", "g": "hoi", "first": true, "t": "Hôm nay {ten} mong điều gì nhất?", "s": "Em mong {ten} được như ý"},
@@ -56,7 +56,7 @@
 {"id": "bf65fb2a", "g": "ngo", "t": "Em là xe, nhưng em có tâm", "s": "Tâm điểm mọi bãi đậu xe"},
 {"id": "2c2c5cfd", "g": "ngo", "t": "Hôm nay không đua, hôm nay đi dạo", "s": "Thua ai cũng được, về nhà là thắng"},
 {"id": "0f39803a", "g": "ngo", "t": "Em đứng yên cả buổi mà cũng mệt", "s": "Làm mẫu đẹp ngoài bãi cực lắm chứ"},
-{"id": "bf71df1f", "g": "ngo", "t": "Chào sếp! Hôm nay sếp chỉ đạo gì?", "s": "Em nghe theo vô lăng của sếp hết"},
+{"id": "bf71df1f", "g": "ngo", "t": "Hôm nay {ten} chỉ đạo gì nào?", "s": "Em nghe theo vô lăng hết"},
 {"id": "9bd717f7", "g": "ngo", "t": "Hệ thống báo: phát hiện {ten} dễ thương", "s": "Không tìm thấy cách khắc phục"},
 {"id": "a4d4fecf", "g": "ngo", "t": "Lại gặp nhau rồi, duyên ghê {ten} ha", "s": "Chắc tại {ten} giữ chìa khoá của em"},
 {"id": "8d2973d2", "g": "ngo", "t": "Em vừa mơ được đi rửa xe", "s": "Tỉnh dậy vẫn còn hy vọng nha {ten}"},
@@ -255,7 +255,7 @@
 {"id": "a4d6ff61", "g": "le", "le": "valentine", "d": [1, 3], "t": "Còn {n} ngày nữa là Valentine đó", "s": "Hoa hay sô-cô-la, {ten} chọn chưa?"},
 {"id": "f0ec975b", "g": "le", "le": "valentine", "d": [0, 0], "t": "Valentine rồi, ghế bên cạnh có ai chưa?", "s": "Chưa có thì có em nè {ten}"},
 {"id": "d4b93bd8", "g": "le", "le": "valentine", "d": [0, 0], "t": "Hôm nay phải thật lãng mạn nha", "s": "Em hứa chạy êm cho {ten} nói lời ngọt"},
-{"id": "e1721873", "g": "le", "le": "pnqt", "d": [1, 3], "t": "Còn {n} ngày nữa là 8/3", "s": "Hoa tươi thì nên đặt trước nha {ten}"},
+{"id": "e1721873", "g": "le", "le": "pnqt", "d": [1, 3], "t": "Còn {n} ngày nữa là 8/3", "s": "Lời chúc cho chị em, {ten} nghĩ ra chưa?"},
 {"id": "78fae3c5", "g": "le", "le": "pnqt", "d": [0, 0], "t": "8/3 rồi, hôm nay phái đẹp là nhất", "s": "Chúc một nửa thế giới luôn rạng rỡ"},
 {"id": "3f57eb73", "g": "le", "le": "gpmn", "d": [2, 7], "t": "Còn {n} ngày nữa nghỉ lễ 30/4", "s": "Đi biển hay lên núi đây {ten}?"},
 {"id": "8f896c97", "g": "le", "le": "gpmn", "d": [1, 1], "t": "Mai nghỉ lễ rồi, đồ đạc xong chưa?", "s": "Đi sớm cho đỡ kẹt nha {ten}"},
@@ -266,7 +266,7 @@
 {"id": "a3b1b0c8", "g": "le", "le": "quockhanh", "d": [2, 7], "t": "Còn {n} ngày nữa là lễ 2/9", "s": "Đi đâu thì tính sớm kẻo hết phòng nha"},
 {"id": "474951f3", "g": "le", "le": "quockhanh", "d": [0, 0], "t": "Mừng Quốc khánh nha {ten}!", "s": "Cờ đỏ khắp phố, đẹp ghê"},
 {"id": "4a4bc0c5", "g": "le", "le": "quockhanh", "d": [1, 1], "t": "Mai lễ 2/9 rồi đó {ten}", "s": "Kiểm lốp, châm nước rồi mình lên đường"},
-{"id": "243c689a", "g": "le", "le": "pnvn", "d": [1, 3], "t": "Còn {n} ngày nữa là 20/10", "s": "Nhắc nhẹ vậy thôi, {ten} hiểu mà"},
+{"id": "243c689a", "g": "le", "le": "pnvn", "d": [1, 3], "t": "Còn {n} ngày nữa là 20/10", "s": "Nhớ dành lời chúc cho chị em nha {ten}"},
 {"id": "ddeebdc2", "g": "le", "le": "pnvn", "d": [0, 0], "t": "20/10 rồi, chúc chị em thật vui", "s": "Hôm nay {ten} ghé tiệm hoa không?"},
 {"id": "9b45cb0c", "g": "le", "le": "nhagiao", "d": [1, 3], "t": "Còn {n} ngày nữa là 20/11", "s": "Ghé thăm thầy cô cũ không {ten}?"},
 {"id": "ea2ef2b3", "g": "le", "le": "nhagiao", "d": [0, 0], "t": "20/11 rồi, nhớ thầy cô ghê", "s": "Gọi một cuộc hỏi thăm cũng ấm lòng"}
