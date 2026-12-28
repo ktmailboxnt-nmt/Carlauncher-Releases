@@ -1,6 +1,6 @@
 {
   "version": "1.3.2",
-  "apk": "apk/Carlauncher-1.3.2.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.3.2.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.3.2/Carlauncher-1.3.2.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.3.2/Carlauncher-phone-1.3.2.apk",
   "notes": "🛠 Sửa văng app lúc mở trên máy Android 6\n🛟 Việc phụ lúc khởi động lỗi không còn làm app không mở được\n▶ XemSach: vuốt xuống trên video (hoặc Back) để thu video xuống góc\n🗺 Màn chip đồ hoạ yếu tự dùng bản đồ dự phòng"
 }
