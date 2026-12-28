@@ -1,6 +1,6 @@
 {
   "version": "1.4.0",
-  "apk": "apk/Carlauncher-1.4.0.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.4.0.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.0/Carlauncher-1.4.0.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.0/Carlauncher-phone-1.4.0.apk",
   "notes": "Ô màn chính khi chia màn (ô cao, hẹp) xếp dọc, hết trống. XemSach mất mạng lúc tải thì có mạng lại tự tải lại."
 }
