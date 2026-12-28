@@ -1,6 +1,6 @@
 {
-  "version": "1.4.3",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.3/Carlauncher-1.4.3.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.3/Carlauncher-phone-1.4.3.apk",
-  "notes": "Bố cục Bản đồ + ô nổi với YouTube: ô to hơn, kéo dời / đổi cỡ được. XemSach: quảng cáo kẹt ở 0 giây tự tải lại video."
+  "version": "1.4.4",
+  "apk": "apk/Carlauncher-1.4.4.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.4.4.apk",
+  "notes": "XemSach cửa sổ nhỏ: video xem trước ở trang phía sau không còn làm dừng video đang xem."
 }
