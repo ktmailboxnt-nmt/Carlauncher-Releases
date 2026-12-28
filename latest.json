@@ -1,6 +1,6 @@
 {
   "version": "1.4.2",
-  "apk": "apk/Carlauncher-1.4.2.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.4.2.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.2/Carlauncher-1.4.2.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.2/Carlauncher-phone-1.4.2.apk",
   "notes": "XemSach: sửa nút mic — trang YouTube đòi quyền micro thì app đóng hộp đó và tự nghe giọng nói rồi tìm."
 }
