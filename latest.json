@@ -1,6 +1,6 @@
 {
-  "version": "1.2.9",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.9/Carlauncher-1.2.9.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.2.9/Carlauncher-phone-1.2.9.apk",
-  "notes": "📺 Cài được trên màn xe và Android box chạy Android 8.1 (trước đây phải từ Android 9)"
+  "version": "1.3.0",
+  "apk": "apk/Carlauncher-1.3.0.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.3.0.apk",
+  "notes": "📺 Cài được trên màn xe và Android box đời cũ chạy Android 6, 7, 8 (trước đây phải từ Android 8.1)"
 }
