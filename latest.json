@@ -1,6 +1,6 @@
 {
   "version": "1.3.8",
-  "apk": "apk/Carlauncher-1.3.8.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.3.8.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.3.8/Carlauncher-1.3.8.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.3.8/Carlauncher-phone-1.3.8.apk",
   "notes": "Sửa cảnh báo nhầm điện áp bình 0,0 V (dây OBD có công tắc). Bỏ 2 vệt đỏ dưới gầm xe ở màn chính."
 }
