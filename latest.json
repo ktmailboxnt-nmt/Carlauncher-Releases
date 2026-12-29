@@ -1,6 +1,6 @@
 {
- "version": "1.4.7",
- "apk": "apk/Carlauncher-1.4.7.apk",
- "apk_phone": "apk/Carlauncher-phone-1.4.7.apk",
- "notes": "▶ XemSach: bố cục bản đồ lớn (ô nổi) và lúc phát nền hết bị YouTube tự dừng; bị dừng rồi bấm ▶ là phát lại được\n🔲 Thông báo đổi bố cục hiện ở trên màn, không che thanh nút dưới"
+  "version": "1.4.7",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.7/Carlauncher-1.4.7.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.7/Carlauncher-phone-1.4.7.apk",
+  "notes": "▶ XemSach: bố cục bản đồ lớn (ô nổi) và lúc phát nền hết bị YouTube tự dừng; bị dừng rồi bấm ▶ là phát lại được\n🔲 Thông báo đổi bố cục hiện ở trên màn, không che thanh nút dưới"
 }
