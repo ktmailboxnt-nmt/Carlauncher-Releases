@@ -1,6 +1,6 @@
 {
-  "version": "1.4.6",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.6/Carlauncher-1.4.6.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.6/Carlauncher-phone-1.4.6.apk",
-  "notes": "▶ XemSach cửa sổ nhỏ: hết bị dừng nhạc sau khoảng 30 giây / sau quảng cáo\n🎤 XemSach: nút 🎤 riêng trong ô tìm kiếm; máy không nghe được thì mở khung \"Nói ngay\" của Google"
+ "version": "1.4.7",
+ "apk": "apk/Carlauncher-1.4.7.apk",
+ "apk_phone": "apk/Carlauncher-phone-1.4.7.apk",
+ "notes": "▶ XemSach: bố cục bản đồ lớn (ô nổi) và lúc phát nền hết bị YouTube tự dừng; bị dừng rồi bấm ▶ là phát lại được\n🔲 Thông báo đổi bố cục hiện ở trên màn, không che thanh nút dưới"
 }
