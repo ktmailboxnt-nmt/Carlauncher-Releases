@@ -1,6 +1,6 @@
 {
   "version": "1.4.9",
-  "apk": "apk/Carlauncher-1.4.9.apk",
-  "apk_phone": "apk/Carlauncher-phone-1.4.9.apk",
+  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.9/Carlauncher-1.4.9.apk",
+  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.9/Carlauncher-phone-1.4.9.apk",
   "notes": "⚙ Cài đặt gọn hơn: mỗi mục chia thành các tab nhỏ, nút chọn to dễ bấm\n🚗 \"Bù tốc độ\" dời sang Bản đồ & dẫn đường → Tốc độ; mọi lựa chọn đã chỉnh vẫn giữ nguyên\n✨ Xem thử hiệu ứng mở máy: Cài đặt tự đóng lại để xem ngay\n🔔 Sửa lỗi cập nhật xong không hiện hộp \"Có gì mới\""
 }
