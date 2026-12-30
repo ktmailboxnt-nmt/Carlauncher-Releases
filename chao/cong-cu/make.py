@@ -39,6 +39,6 @@ def main():
     with open(path, 'w') as f:
         f.write('{"ver": %d, "date": "%s", "lines": [\n' % (out['ver'], today))
         f.write(',\n'.join(json.dumps(l, ensure_ascii=False) for l in lines))
-        f.write('\n], "bye": [\n'); f.write(',\n'.join(json.dumps(l, ensure_ascii=False) for l in bye)); f.write('\n]}\n')
+        f.write('\n], "bye": [\n'); f.write(',\n'.join(json.dumps(l, ensure_ascii=False) for l in bye)); f.write('\n]'); f.write(', "tet": ' + json.dumps(old.get('tet', []), ensure_ascii=False) if old.get('tet') else ''); f.write('}\n')   # câu Tết ta giữ nguyên
     print(f'thêm {len(new)}, tổng {len(lines)} + {len(bye)} câu tạm biệt, ver {out["ver"]}')
 main()
