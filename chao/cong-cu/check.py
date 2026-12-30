@@ -32,6 +32,7 @@ for l in b['lines'] + b.get('bye', []):
     if '{gio}' in x and l.get('w') != ['sapmua']: e('{gio} chỉ dùng với w=sapmua')
     if '{t}' in x and 'w' not in l: e('{t} cần điều kiện w=')
     if BAD.search(x): e('có từ / link không được dùng')
+    if re.search(r'\bem\b', re.sub(r'(chị|trẻ) em\b|\bem (nhỏ|bé)', '', x), re.I): e('xe xưng "mình", không xưng "em"')
     if 'bác tài' in x.lower(): e('dùng {ten} thay cho "bác tài"')
     for k in ('from', 'to'):
         if k in l and not re.fullmatch(r'\d{4}-\d\d-\d\d', l[k]): e(f'{k} phải là YYYY-MM-DD')

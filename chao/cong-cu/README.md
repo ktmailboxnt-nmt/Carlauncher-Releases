@@ -9,7 +9,7 @@ Bộ công cụ này cũng được chép sang `chao/cong-cu/` bên repo Release
 3. `python3 check.py bank.json` phải ra **ĐẠT** rồi mới đưa lên. Có lỗi thì sửa, không đưa lên.
 
 ## Giọng
-Chiếc xe xưng **em**, gọi người lái là `{ten}` (app tự điền tên đã nhập, chưa nhập thì là "bạn"; KHÔNG viết "bác tài", "anh", "sếp"… thẳng vào câu, người lái có thể là nữ hoặc người nhà; câu phải đọc xuôi khi `{ten}` là "bạn", đừng để "bạn" lặp 2 lần).
+Chiếc xe xưng **mình** (bỏ được thì bỏ cho gọn; nói về đồ của xe thì dùng "xe": "đèn xe", "rửa xe"; KHÔNG xưng "em"), gọi người lái là `{ten}` (app tự điền tên đã nhập, chưa nhập thì là "bạn"; KHÔNG viết "bác tài", "anh", "sếp"… thẳng vào câu, người lái có thể là nữ hoặc người nhà; câu phải đọc xuôi khi `{ten}` là "bạn", đừng để "bạn" lặp 2 lần).
 Nói chuyện thân, ngộ, ấm áp, tiếng Việt đời thường, ngắn. Tiêu đề ≤ 44 ký tự, dòng phụ ≤ 52 ký tự (tính cả tên). Không emoji.
 Không: chê ngoại hình, tục, chính trị, tôn giáo gây tranh cãi, hù doạ, tai nạn, quảng cáo, link, xúi chạy nhanh, xúi bấm điện thoại khi lái, đoán giới tính / tuổi / chuyện nhà của người lái.
 Không bịa tin (giá xăng, luật mới, sự kiện). Không chép câu của người khác.

@@ -1,6 +1,6 @@
 {
-  "version": "1.4.8",
-  "apk": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.8/Carlauncher-1.4.8.apk",
-  "apk_phone": "https://github.com/ktmailboxnt-nmt/Carlauncher-Releases/releases/download/v1.4.8/Carlauncher-phone-1.4.8.apk",
-  "notes": "🔧 Nhắc hạn đăng kiểm / bảo hiểm: bấm \"Đã đăng kiểm\" / \"Đã gia hạn\" là nhập luôn hạn mới\n🚗 Showroom: ô thông số xe OBD mới đẹp hơn\n🌆 Nền Cổ điển tự đổi hình thành phố theo nơi xe đang đi\n☀ Ô thời tiết: thêm 24 kiểu mới, có trăng chạy ban đêm"
+  "version": "1.4.9",
+  "apk": "apk/Carlauncher-1.4.9.apk",
+  "apk_phone": "apk/Carlauncher-phone-1.4.9.apk",
+  "notes": "⚙ Cài đặt gọn hơn: mỗi mục chia thành các tab nhỏ, nút chọn to dễ bấm\n🚗 \"Bù tốc độ\" dời sang Bản đồ & dẫn đường → Tốc độ; mọi lựa chọn đã chỉnh vẫn giữ nguyên\n✨ Xem thử hiệu ứng mở máy: Cài đặt tự đóng lại để xem ngay\n🔔 Sửa lỗi cập nhật xong không hiện hộp \"Có gì mới\""
 }
